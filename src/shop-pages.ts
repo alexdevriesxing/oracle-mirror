@@ -1371,21 +1371,27 @@ export function injectShopDiscovery(
     overrides?: Record<string, DailyOracleOverride>;
   } = {},
 ): string {
-  if (!html || html.includes('href="/shop"')) return html;
+  if (!html) return html;
   let next = html;
-  next = next.replace(
-    '<a href="/archive" class="nav-link" data-nav="archive">Archive</a>',
-    '<a href="/shop" class="nav-link nav-link-shop">Emporium</a>\n          <a href="/archive" class="nav-link" data-nav="archive">Archive</a>',
-  );
-  const dailySelection = selectDailyOracleEdit({
-    now: options.now,
-    timezone: options.timezone || DEFAULT_DAILY_ORACLE_TIMEZONE,
-    catalogMap: options.catalogMap,
-    overrides: options.overrides,
-  });
-  const dailyOracleHtml = renderDailyOracleEditCard(dailySelection);
-  const weeklyDeck = getTarotDeckOfTheWeek();
-  const teaser = `${dailyOracleHtml}\n\n      <section id="emporium-teaser" class="emporium-teaser" aria-labelledby="emporium-teaser-title">
+  if (!next.includes('class="nav-link nav-link-shop"')) {
+    next = next.replace(
+      '<a href="/archive" class="nav-link" data-nav="archive">Archive</a>',
+      '<a href="/shop" class="nav-link nav-link-shop">Emporium</a>\n          <a href="/archive" class="nav-link" data-nav="archive">Archive</a>',
+    );
+  }
+  if (!next.includes('id="daily-oracle-edit"') && next.includes("<!-- Choose Your Realm -->")) {
+    const dailySelection = selectDailyOracleEdit({
+      now: options.now,
+      timezone: options.timezone || DEFAULT_DAILY_ORACLE_TIMEZONE,
+      catalogMap: options.catalogMap,
+      overrides: options.overrides,
+    });
+    const dailyOracleHtml = renderDailyOracleEditCard(dailySelection);
+    if (next.includes('id="emporium-teaser"')) {
+      next = next.replace("<!-- Choose Your Realm -->", `${dailyOracleHtml}\n\n      <!-- Choose Your Realm -->`);
+    } else {
+      const weeklyDeck = getTarotDeckOfTheWeek();
+      const teaser = `${dailyOracleHtml}\n\n      <section id="emporium-teaser" class="emporium-teaser" aria-labelledby="emporium-teaser-title">
         <div class="section-divider">&#10022; &#9830; &#10022;</div>
         <p class="emporium-teaser-kicker">The Oracle Mirror Emporium</p>
         <h2 id="emporium-teaser-title">Tarot, Celestial Treasures &amp; Ritual Essentials</h2>
@@ -1398,8 +1404,8 @@ export function injectShopDiscovery(
         </div>
         <p class="emporium-teaser-disclosure">${esc(AMAZON_ASSOCIATES_DISCLOSURE)}</p>
       </section>\n\n      <!-- Choose Your Realm -->`;
-  if (next.includes("<!-- Choose Your Realm -->")) {
-    next = next.replace("<!-- Choose Your Realm -->", teaser);
+      next = next.replace("<!-- Choose Your Realm -->", teaser);
+    }
   }
   return next;
 }
