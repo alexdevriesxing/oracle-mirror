@@ -1728,7 +1728,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
   {
     "slug": "thoth-tarot-deck",
     "asin": "0877284520",
-    "title": "Thoth",
+    "title": "Thoth Tarot Deck (Weiser Books Edition)",
     "creator": "Aleister Crowley",
     "department": "tarot-oracle",
     "format": "Deck & Guidebook",
@@ -1740,7 +1740,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Thoth by Aleister Crowley. Published by Weiser Books. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Thoth Tarot Deck (Weiser Books Edition) by Aleister Crowley. Published by Weiser Books. Independently verified ISBN-10 edition for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -5124,26 +5124,6 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "madame-fortuna-crystal-ball"
     ],
     "summary": "Crystal & gem by R. F. Symes & R Harding. Published by Knopf. Independently verified ISBN-10 edition for crystals & symbolism readers.",
-    "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
-    "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
-    "artworkGlyph": "◇",
-    "schemaType": "Book"
-  },
-  {
-    "slug": "sexual-palmistry",
-    "asin": "1580627900",
-    "title": "Sexual palmistry",
-    "creator": "Nathaniel Altman",
-    "department": "crystals-symbolism",
-    "format": "Paperback",
-    "experienceLevel": "intermediate",
-    "giftPersonas": [
-      "symbolism-explorer"
-    ],
-    "realms": [
-      "madame-fortuna-crystal-ball"
-    ],
-    "summary": "Sexual palmistry by Nathaniel Altman. Published by Adams Media Corp.. Independently verified ISBN-10 edition for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",

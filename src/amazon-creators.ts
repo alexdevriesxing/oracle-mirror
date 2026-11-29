@@ -1,4 +1,4 @@
-import { isValidAsin } from "./affiliate.ts";
+import { DEFAULT_AFFILIATE_TAG, isValidAsin } from "./affiliate.ts";
 
 export interface AmazonCreatorsEnv {
   ORACLE_KV?: KVNamespace;
@@ -336,7 +336,10 @@ export async function fetchCatalogBatch(
   errorCode: string | null;
 }> {
   const marketplace = options.marketplace || env.AMAZON_MARKETPLACE?.trim() || "www.amazon.com";
-  const partnerTag = options.partnerTag || env.AMAZON_PARTNER_TAG?.trim() || "xelarindo-20";
+  const partnerTag =
+    marketplace.toLowerCase() === "www.amazon.com"
+      ? DEFAULT_AFFILIATE_TAG
+      : options.partnerTag || env.AMAZON_PARTNER_TAG?.trim() || DEFAULT_AFFILIATE_TAG;
   const fetchImpl = options.fetchImpl || fetch;
   const validAsins = Array.from(new Set(asins.map((a) => a.trim().toUpperCase()).filter(isValidAsin)));
   const items = new Map<string, CatalogItemMetadata>();

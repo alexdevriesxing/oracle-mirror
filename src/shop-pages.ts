@@ -13,6 +13,12 @@ import {
   type CatalogItemMetadata,
 } from "./amazon-creators.ts";
 import {
+  DEFAULT_DAILY_ORACLE_TIMEZONE,
+  renderDailyOracleEditCard,
+  selectDailyOracleEdit,
+  type DailyOracleOverride,
+} from "./daily-oracle-edit.ts";
+import {
   BOUNTY_OFFERS,
   BUYING_GUIDES,
   GIFT_PERSONAS,
@@ -1158,6 +1164,108 @@ function renderAnalyticsReportPage(health?: CatalogHealthSummary): Response {
   });
 }
 
+function renderCommercialAdminPage(): Response {
+  const title = "Commercial Administration | Oracle Mirror Emporium";
+  const description = "Protected commercial administration, Daily Oracle Edit rotation overrides, integrity monitoring, and CSV exports.";
+  const body = `
+    <nav class="shop-crumb" aria-label="Breadcrumb"><a href="/">Oracle Mirror</a><span>&#8250;</span><a href="/shop">Emporium</a><span>&#8250;</span><span>Commercial Admin</span></nav>
+    <header class="shop-hero">
+      <p class="shop-kicker">Protected Commercial Console</p>
+      <h1>Emporium Commercial Administration</h1>
+      <p>Manage Daily Oracle Edit rotation overrides, review privacy-compliant aggregate analytics, inspect automated affiliate integrity checks, and export CSV reports.</p>
+    </header>
+    <section class="shop-admin-panel">
+      <h2>Administrator Access</h2>
+      <div class="shop-admin-controls">
+        <input id="admin-token-input" type="password" placeholder="Enter Admin Bearer Token" aria-label="Admin Bearer Token" autocomplete="off">
+        <button id="admin-load-btn" class="shop-amazon-btn" type="button">Load Commercial Dashboard</button>
+      </div>
+      <p id="admin-status-msg" class="shop-muted" style="margin-top:0.65rem;">Enter your configured admin token to inspect aggregate commercial metrics and export CSVs.</p>
+    </section>
+    <section id="admin-dashboard" hidden>
+      <div class="shop-admin-panel">
+        <h2>CSV Exports</h2>
+        <div class="shop-admin-controls">
+          <button type="button" class="btn-ghost" data-export-type="catalog">Export Catalog CSV</button>
+          <button type="button" class="btn-ghost" data-export-type="rotation">Export 30-Day Rotation CSV</button>
+          <button type="button" class="btn-ghost" data-export-type="analytics">Export Aggregate Analytics CSV</button>
+          <button type="button" class="btn-ghost" data-export-type="integrity">Export Integrity Report CSV</button>
+          <button type="button" class="shop-amazon-btn" id="admin-run-integrity-btn">Run Integrity Check Now</button>
+        </div>
+      </div>
+      <div class="shop-admin-panel">
+        <h2>Daily Oracle Edit Override</h2>
+        <div class="shop-admin-controls">
+          <input id="override-date" type="date" aria-label="Override Date">
+          <input id="override-slug" type="text" placeholder="Product slug (e.g. rider-waite-tarot-deck)" aria-label="Product Slug">
+          <input id="override-note" type="text" placeholder="Optional editorial note" aria-label="Editorial Note">
+          <button type="button" class="shop-amazon-btn" id="override-save-btn">Save Override</button>
+          <button type="button" class="btn-ghost" id="override-clear-btn">Clear Date Override</button>
+        </div>
+      </div>
+      <div class="shop-admin-panel">
+        <h2>Summary &amp; Integrity Snapshot</h2>
+        <pre id="admin-summary-json" style="white-space:pre-wrap;color:#e9dec8;font-size:0.84rem;max-height:420px;overflow:auto;"></pre>
+      </div>
+    </section>
+    <script>
+      (function () {
+        var tokenInput = document.getElementById("admin-token-input");
+        var loadBtn = document.getElementById("admin-load-btn");
+        var statusEl = document.getElementById("admin-status-msg");
+        var dashEl = document.getElementById("admin-dashboard");
+        var jsonEl = document.getElementById("admin-summary-json");
+        function authHeaders() {
+          return { "Authorization": "Bearer " + (tokenInput.value || "").trim(), "Content-Type": "application/json" };
+        }
+        async function loadSummary() {
+          statusEl.textContent = "Loading...";
+          var res = await fetch("/api/shop/admin/summary", { headers: authHeaders() });
+          if (!res.ok) { statusEl.textContent = "Unauthorized or unavailable (" + res.status + ")."; dashEl.hidden = true; return; }
+          var data = await res.json();
+          dashEl.hidden = false;
+          statusEl.textContent = "Authenticated. Integrity status: " + (data.integrity && data.integrity.status || "unknown");
+          jsonEl.textContent = JSON.stringify(data, null, 2);
+        }
+        loadBtn.addEventListener("click", loadSummary);
+        document.querySelectorAll("[data-export-type]").forEach(function (btn) {
+          btn.addEventListener("click", async function () {
+            var type = btn.getAttribute("data-export-type");
+            var res = await fetch("/api/shop/admin/export?type=" + encodeURIComponent(type), { headers: authHeaders() });
+            if (!res.ok) { statusEl.textContent = "Export failed (" + res.status + ")."; return; }
+            var blob = await res.blob();
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement("a");
+            a.href = url;
+            a.download = "oracle-mirror-" + type + ".csv";
+            a.click();
+            URL.revokeObjectURL(url);
+          });
+        });
+        document.getElementById("admin-run-integrity-btn").addEventListener("click", async function () {
+          await fetch("/api/shop/admin/integrity", { method: "POST", headers: authHeaders() });
+          await loadSummary();
+        });
+        document.getElementById("override-save-btn").addEventListener("click", async function () {
+          var dateKey = document.getElementById("override-date").value;
+          var slug = document.getElementById("override-slug").value;
+          var editorialNote = document.getElementById("override-note").value;
+          await fetch("/api/shop/admin/override", { method: "POST", headers: authHeaders(), body: JSON.stringify({ dateKey: dateKey, slug: slug, editorialNote: editorialNote }) });
+          await loadSummary();
+        });
+        document.getElementById("override-clear-btn").addEventListener("click", async function () {
+          var dateKey = document.getElementById("override-date").value;
+          await fetch("/api/shop/admin/override", { method: "POST", headers: authHeaders(), body: JSON.stringify({ dateKey: dateKey, clear: true }) });
+          await loadSummary();
+        });
+      })();
+    </script>
+  `;
+  return new Response(layout({ title, description, path: "/shop/admin", body, noindex: true }), {
+    headers: { "Content-Type": "text/html; charset=UTF-8", "Cache-Control": "no-store, no-cache, must-revalidate" },
+  });
+}
+
 export function isShopRoute(pathname: string): boolean {
   return pathname === "/shop" || pathname === "/shop/" || pathname.startsWith("/shop/");
 }
@@ -1176,6 +1284,7 @@ function routeShopWithCatalog(
   if (normalized === "/shop/guides") return renderGuidesIndex();
   if (normalized === "/shop/social") return renderSocialWorkflowPage();
   if (normalized === "/shop/analytics") return renderAnalyticsReportPage(health);
+  if (normalized === "/shop/admin") return renderCommercialAdminPage();
 
   if (normalized.startsWith("/shop/departments/")) {
     const slug = normalized.slice("/shop/departments/".length);
@@ -1250,18 +1359,33 @@ export function augmentSitemapWithShop(xml: string): string {
 
 export function augmentLlmsWithShop(text: string): string {
   if (text.includes(`${HOST}/shop`)) return text;
-  return `${text.trimEnd()}\n\n## The Oracle Mirror Emporium\n- Curated shop: ${HOST}/shop — Tarot, Celestial Treasures & Ritual Essentials (${SHOP_PRODUCTS.length} verified editions).\n- Oracle Reading Library: ${HOST}/shop/reading-library — curated tarot, astrology, dream, I Ching, rune, and numerology books.\n- Tarot Deck of the Week: ${HOST}/shop/tarot-deck-of-the-week — weekly tarot deck spotlight.\n- Shop Your Realm: ${HOST}/shop/realms — curated collections paired with Oracle Mirror realms.\n- Gift Discovery: ${HOST}/shop/gift-finder — voluntary, privacy-safe mystical gift matcher.\n- Buying Guides: ${HOST}/shop/guides — ${BUYING_GUIDES.length} grounded editorial guides.\n- Disclosure: ${AMAZON_ASSOCIATES_DISCLOSURE}\n`;
+  return `${text.trimEnd()}\n\n## The Oracle Mirror Emporium\n- Curated shop: ${HOST}/shop — Tarot, Celestial Treasures & Ritual Essentials (${SHOP_PRODUCTS.length} verified editions).\n- The Daily Oracle Edit: ${HOST}/api/daily-oracle-edit — balanced 30-day daily spotlight rotating at midnight Europe/Amsterdam.\n- Oracle Reading Library: ${HOST}/shop/reading-library — curated tarot, astrology, dream, I Ching, rune, and numerology books.\n- Tarot Deck of the Week: ${HOST}/shop/tarot-deck-of-the-week — weekly tarot deck spotlight.\n- Shop Your Realm: ${HOST}/shop/realms — curated collections paired with Oracle Mirror realms.\n- Gift Discovery: ${HOST}/shop/gift-finder — voluntary, privacy-safe mystical gift matcher.\n- Buying Guides: ${HOST}/shop/guides — ${BUYING_GUIDES.length} grounded editorial guides.\n- Disclosure: ${AMAZON_ASSOCIATES_DISCLOSURE}\n`;
 }
 
-export function injectShopDiscovery(html: string): string {
+export function injectShopDiscovery(
+  html: string,
+  options: {
+    now?: Date;
+    timezone?: string;
+    catalogMap?: Map<string, CatalogItemMetadata>;
+    overrides?: Record<string, DailyOracleOverride>;
+  } = {},
+): string {
   if (!html || html.includes('href="/shop"')) return html;
   let next = html;
   next = next.replace(
     '<a href="/archive" class="nav-link" data-nav="archive">Archive</a>',
     '<a href="/shop" class="nav-link nav-link-shop">Emporium</a>\n          <a href="/archive" class="nav-link" data-nav="archive">Archive</a>',
   );
+  const dailySelection = selectDailyOracleEdit({
+    now: options.now,
+    timezone: options.timezone || DEFAULT_DAILY_ORACLE_TIMEZONE,
+    catalogMap: options.catalogMap,
+    overrides: options.overrides,
+  });
+  const dailyOracleHtml = renderDailyOracleEditCard(dailySelection);
   const weeklyDeck = getTarotDeckOfTheWeek();
-  const teaser = `<section id="emporium-teaser" class="emporium-teaser" aria-labelledby="emporium-teaser-title">
+  const teaser = `${dailyOracleHtml}\n\n      <section id="emporium-teaser" class="emporium-teaser" aria-labelledby="emporium-teaser-title">
         <div class="section-divider">&#10022; &#9830; &#10022;</div>
         <p class="emporium-teaser-kicker">The Oracle Mirror Emporium</p>
         <h2 id="emporium-teaser-title">Tarot, Celestial Treasures &amp; Ritual Essentials</h2>
@@ -1305,6 +1429,12 @@ export function renderEditorialShopCallout(pathname: string): string {
   } else if (pathname.startsWith("/numerology/") && pathname !== "/numerology/advanced") {
     realmSlug = "pythius-numerology-chamber";
     label = "Explore Numerology & Reflection Companions in Pythius's Shelf";
+  } else if (pathname.startsWith("/lenormand/")) {
+    realmSlug = "seraphina-tarot-library";
+    label = "Explore Lenormand Decks & Companions in Seraphina's Shelf";
+  } else if (pathname.startsWith("/palmistry/")) {
+    realmSlug = "madame-fortuna-crystal-ball";
+    label = "Explore Symbolism & Hand-Reading Books in Madame Fortuna's Cabinet";
   }
   if (!realmSlug) return "";
   return `<aside class="oracle-editorial-shop" aria-label="Related Emporium shelf">

@@ -46,7 +46,7 @@ test("affiliate link utility validates ASINs, applies tracking tag, and sets spo
   });
   assert.equal(
     buildAmazonProductUrl("091386613X", { channel: "instagram", config: customConfig }),
-    "https://www.amazon.com/dp/091386613X?tag=xelarindo-ig-20",
+    "https://www.amazon.com/dp/091386613X?tag=xelarindo-20",
   );
 
   const attrs = affiliateLinkAttributes("B09N21ZD7B");

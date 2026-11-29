@@ -21,9 +21,10 @@ AMAZON_APPLICATION_ID = "xelarindo-20.xelarindo-20"
 AMAZON_CREDENTIAL_VERSION = "3.1"
 AMAZON_PARTNER_TAG = "xelarindo-20"
 AMAZON_MARKETPLACE = "www.amazon.com"
+DAILY_ORACLE_TIMEZONE = "Europe/Amsterdam"
 
-# The temporary World Cup / Oracle of Olympus feature and its scheduled sync
-# were removed in V2 Pass 2. No scheduled trigger remains.
+[triggers]
+crons = ["15 0 * * *"]
 
 [assets]
 directory = "./public"

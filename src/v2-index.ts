@@ -48,8 +48,17 @@ import {
   isShopRoute,
   renderEditorialShopCallout,
 } from "./shop-pages.ts";
-import { getCatalogHealth } from "./amazon-creators.ts";
-import { SHOP_PRODUCTS } from "./shop-data.ts";
+import { getCachedCatalogMap, getCatalogHealth } from "./amazon-creators.ts";
+import { readLatestIntegrityReport, runAffiliateIntegrityCheck } from "./affiliate-integrity.ts";
+import { handleCommercialAdminApi, type CommercialAdminEnv } from "./commercial-admin.ts";
+import {
+  DAILY_ORACLE_EDIT_POOL,
+  DEFAULT_DAILY_ORACLE_TIMEZONE,
+  getDailyOracleCacheControl,
+  readDailyOracleOverrides,
+  selectDailyOracleEdit,
+} from "./daily-oracle-edit.ts";
+import { SHOP_PRODUCTS, productBySlug } from "./shop-data.ts";
 import { buildPublicEditorialManifest } from "./routine-manifest.ts";
 import {
   augmentLlmsWithEditorial,
@@ -60,7 +69,7 @@ import {
 
 const FULL_SHELL_QUERY = "__oracle_full_shell";
 declare const __BUILD_COMMIT__: string;
-type V2Env = Env & TelemetryEnv & CouncilEnv;
+type V2Env = Env & TelemetryEnv & CouncilEnv & CommercialAdminEnv;
 
 function responseWithBody(response: Response, body: string, contentType?: string): Response {
   const headers = new Headers(response.headers);
@@ -90,15 +99,28 @@ function injectDreamLibraryDiscovery(html: string): string {
   return next;
 }
 
-function safeDiscoveryHtml(html: string, pathname = ""): string {
-  const discovered = injectShopDiscovery(injectKnowledgeGraphDiscovery(injectDivinationDiscovery(injectDreamLibraryDiscovery(injectPalmistryDiscovery(injectAstrologyDiscovery(injectAdvancedIChingDiscovery(injectAdvancedNumerologyDiscovery(injectAdvancedTarotDiscovery(injectLenormandDiscovery(injectRunesDiscovery(html)))))))))));
-  return injectReferenceSearchDiscovery(
+function safeDiscoveryHtml(
+  html: string,
+  pathname = "",
+  shopOptions: Parameters<typeof injectShopDiscovery>[1] = {},
+): string {
+  const discovered = injectShopDiscovery(injectKnowledgeGraphDiscovery(injectDivinationDiscovery(injectDreamLibraryDiscovery(injectPalmistryDiscovery(injectAstrologyDiscovery(injectAdvancedIChingDiscovery(injectAdvancedNumerologyDiscovery(injectAdvancedTarotDiscovery(injectLenormandDiscovery(injectRunesDiscovery(html)))))))))), shopOptions);
+  let out = injectReferenceSearchDiscovery(
     discovered
       .replace(' class="card card-runes" data-realm="runes"', ' class="card card-runes"')
       .replace("Seekers can consult ten mystical realms:", "Seekers can consult many mystical realms, including:")
       .replace("and the Dawn Oracle's Daily Fortune scroll.", "the Dawn Oracle's Daily Fortune scroll, the expanded Dream Library, the grounded Divination Reference Library, cross-system Mystical Themes, universal Reference Search, Elder Futhark Rune Casting, Lenormand card reading, advanced 78-card Tarot, advanced numerology, Advanced I Ching, astrology/lunar reference guides, and Advanced Palmistry."),
     pathname,
   );
+  if ((pathname === "/" || pathname === "") && out.includes('id="daily-oracle-edit"')) {
+    if (!out.includes('href="/shop.css"')) {
+      out = out.replace("</head>", '<link rel="stylesheet" href="/shop.css"></head>');
+    }
+    if (!out.includes('src="/shop.js"')) {
+      out = out.replace("</body>", '<script src="/shop.js" defer></script></body>');
+    }
+  }
+  return out;
 }
 
 function augmentRuneLlms(text: string): string {
@@ -119,7 +141,7 @@ async function decorateStandaloneKnowledge(response: Response, request: Request)
   return responseWithBody(response, injectReferenceSearchDiscovery(html, path), "text/html; charset=UTF-8");
 }
 
-async function applyFreshnessTransforms(response: Response, request: Request): Promise<Response> {
+async function applyFreshnessTransforms(response: Response, request: Request, env?: V2Env): Promise<Response> {
   if (request.method !== "GET" || !response.ok) return response;
   const url = new URL(request.url);
   if (url.pathname === "/llms.txt") {
@@ -162,8 +184,22 @@ async function applyFreshnessTransforms(response: Response, request: Request): P
     return responseWithBody(response, body, "application/xml; charset=UTF-8");
   }
   if (isHtmlResponse(response)) {
-    const html = safeDiscoveryHtml(rewriteHtmlFreshness(await response.text(), url.pathname), url.pathname);
-    return responseWithBody(response, injectKnowledgeGraph(html, url.pathname), "text/html; charset=UTF-8");
+    let shopOptions: Parameters<typeof injectShopDiscovery>[1] = {};
+    const timezone = env?.DAILY_ORACLE_TIMEZONE || DEFAULT_DAILY_ORACLE_TIMEZONE;
+    if (url.pathname === "/" && env) {
+      const poolAsins = DAILY_ORACLE_EDIT_POOL.map((s) => productBySlug(s.slug)?.asin).filter((a): a is string => Boolean(a));
+      const [catalogMap, overrides] = await Promise.all([
+        getCachedCatalogMap(env, poolAsins),
+        readDailyOracleOverrides(env),
+      ]);
+      shopOptions = { timezone, catalogMap, overrides };
+    }
+    const html = safeDiscoveryHtml(rewriteHtmlFreshness(await response.text(), url.pathname), url.pathname, shopOptions);
+    const out = responseWithBody(response, injectKnowledgeGraph(html, url.pathname), "text/html; charset=UTF-8");
+    if (url.pathname === "/") {
+      out.headers.set("Cache-Control", getDailyOracleCacheControl(timezone));
+    }
+    return out;
   }
   return response;
 }
@@ -217,6 +253,39 @@ export default {
         }),
       );
     }
+    if (url.pathname === "/api/daily-oracle-edit" && request.method === "GET") {
+      const timezone = env.DAILY_ORACLE_TIMEZONE || DEFAULT_DAILY_ORACLE_TIMEZONE;
+      const poolAsins = DAILY_ORACLE_EDIT_POOL.map((s) => productBySlug(s.slug)?.asin).filter((a): a is string => Boolean(a));
+      const [catalogMap, overrides] = await Promise.all([
+        getCachedCatalogMap(env, poolAsins),
+        readDailyOracleOverrides(env),
+      ]);
+      const selection = selectDailyOracleEdit({ timezone, catalogMap, overrides });
+      return withSecurityHeaders(
+        new Response(JSON.stringify(selection, null, 2), {
+          status: 200,
+          headers: {
+            "Content-Type": "application/json; charset=UTF-8",
+            "Cache-Control": getDailyOracleCacheControl(timezone),
+          },
+        }),
+      );
+    }
+    if (url.pathname === "/api/shop/integrity" && request.method === "GET") {
+      const report = await readLatestIntegrityReport(env);
+      return withSecurityHeaders(
+        new Response(JSON.stringify(report, null, 2), {
+          status: 200,
+          headers: {
+            "Content-Type": "application/json; charset=UTF-8",
+            "Cache-Control": "no-store, no-cache, must-revalidate",
+          },
+        }),
+      );
+    }
+    if (url.pathname.startsWith("/api/shop/admin/")) {
+      return withSecurityHeaders(await handleCommercialAdminApi(request, env));
+    }
     if (url.pathname === "/api/editorial-manifest.json" && request.method === "GET") {
       return withSecurityHeaders(
         new Response(JSON.stringify(buildPublicEditorialManifest(), null, 2), {
@@ -242,9 +311,11 @@ export default {
     if (request.method === "GET" && isDivinationRoute(url.pathname)) return withSecurityHeaders(await decorateStandaloneKnowledge(handleDivinationRoute(url.pathname), request));
     if (isRetiredEventPath(url.pathname)) return withSecurityHeaders(removedLegacyEventResponse(request));
     let response = await app.fetch(request, env, ctx);
-    response = await applyFreshnessTransforms(response, request);
+    response = await applyFreshnessTransforms(response, request, env);
     response = await transformHtmlResponse(response, request);
     return withSecurityHeaders(response);
   },
-  async scheduled(_controller: ScheduledController, _env: V2Env, _ctx: ExecutionContext): Promise<void> { return; },
+  async scheduled(_controller: ScheduledController, env: V2Env, _ctx: ExecutionContext): Promise<void> {
+    await runAffiliateIntegrityCheck(env);
+  },
 } satisfies ExportedHandler<V2Env>;

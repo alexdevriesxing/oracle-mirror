@@ -1,5 +1,8 @@
+import { recordAggregateCommercialEvent } from "./commercial-admin.ts";
+
 export type TelemetryEnv = {
   ANALYTICS?: AnalyticsEngineDataset;
+  ORACLE_KV?: KVNamespace;
   CF_VERSION_METADATA?: {
     id?: string;
     tag?: string;
@@ -170,6 +173,10 @@ export async function handleTelemetry(request: Request, env: TelemetryEnv): Prom
     }
   } else {
     console.log(JSON.stringify({ type: "oracle_telemetry", session_id: sessionId, events: events.length }));
+  }
+
+  for (const event of events) {
+    await recordAggregateCommercialEvent(env, event.event, event.strings);
   }
 
   return new Response(null, {

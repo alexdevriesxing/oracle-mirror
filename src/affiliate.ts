@@ -69,7 +69,9 @@ export function resolveAffiliateTag(
   channel: AffiliateChannel = "website",
   config: AffiliateConfig = createAffiliateConfig(),
 ): string {
-  if (channel === "website" && config.marketplaceHost === "https://www.amazon.com") {
+  // Enforce xelarindo-20 on www.amazon.com across both website and permitted social channels
+  // so channel-specific settings can never accidentally replace the required primary tag.
+  if (config.marketplaceHost === "https://www.amazon.com") {
     return DEFAULT_AFFILIATE_TAG;
   }
   const channelTag = config.channelTags[channel]?.trim();

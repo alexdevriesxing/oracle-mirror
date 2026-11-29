@@ -41,8 +41,13 @@ function emitShopEvent(eventName, payload = {}) {
     if (Array.isArray(window.dataLayer)) {
       window.dataLayer.push({ event: eventName, ...payload });
     }
+    let sid = sessionStorage.getItem("oracle-telemetry-session") || "";
+    if (sid.length < 8) {
+      sid = `shop-${Math.random().toString(36).slice(2, 12)}`;
+      sessionStorage.setItem("oracle-telemetry-session", sid);
+    }
     const body = JSON.stringify({
-      sessionId: sessionStorage.getItem("oracle-telemetry-session") || "shop-session",
+      session_id: sid,
       events: [{ event: eventName, timestamp: new Date().toISOString(), page_path: window.location.pathname, ...payload }],
     });
     if (navigator.sendBeacon) {
@@ -262,18 +267,35 @@ function initTelemetryAndAnalytics() {
     }
   }
 
+  const dailyOracleEl = document.getElementById("daily-oracle-edit");
+  if (dailyOracleEl && !sessionStorage.getItem("oracle-daily-edit-impressed")) {
+    sessionStorage.setItem("oracle-daily-edit-impressed", "1");
+    emitShopEvent("daily_oracle_edit_impression", {
+      daily_edit_id: dailyOracleEl.getAttribute("data-daily-edit-id") || "",
+      shop_product: dailyOracleEl.getAttribute("data-shop-product") || "",
+      shop_department: dailyOracleEl.getAttribute("data-shop-department") || "",
+    });
+  }
+
   document.addEventListener("click", (event) => {
     const target = event.target instanceof Element ? event.target.closest("[data-affiliate-click]") : null;
     if (!target) return;
     const nextStats = readStats();
     nextStats.outboundClicks += 1;
     writeStats(nextStats);
-    emitShopEvent("affiliate_outbound_click", {
+    const basePayload = {
       shop_product: target.getAttribute("data-shop-product") || "",
       shop_department: target.getAttribute("data-shop-department") || "",
       affiliate_tag: target.getAttribute("data-affiliate-tag") || "xelarindo-20",
       affiliate_channel: "website",
-    });
+    };
+    emitShopEvent("affiliate_outbound_click", basePayload);
+    if (target.hasAttribute("data-daily-oracle-click")) {
+      emitShopEvent("daily_oracle_edit_click", {
+        ...basePayload,
+        daily_edit_id: target.getAttribute("data-daily-edit-id") || "",
+      });
+    }
   });
 
   const viewsEl = document.getElementById("stat-shop-views");
