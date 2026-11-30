@@ -17,6 +17,8 @@ import { handleTelemetry } from "./telemetry.ts";
 import type { TelemetryEnv } from "./telemetry.ts";
 import { handleCouncil } from "./council.ts";
 import type { CouncilEnv } from "./council.ts";
+import { guardAi } from "./ai-budget.ts";
+import type { AiBudgetEnv } from "./ai-budget.ts";
 import { augmentSitemapWithRunes, handleRuneRoute, injectRunesDiscovery, isRuneRoute } from "./runes-pages.ts";
 import { augmentLlmsWithLenormand, augmentSitemapWithLenormand, handleLenormandRoute, injectLenormandDiscovery, isLenormandRoute } from "./lenormand-pages.ts";
 import { augmentLlmsWithAdvancedTarot, augmentSitemapWithAdvancedTarot, handleAdvancedTarotRoute, injectAdvancedTarotDiscovery, isAdvancedTarotRoute } from "./tarot-pages.ts";
@@ -67,9 +69,12 @@ import {
   isEditorialRoute,
 } from "./editorial-pages.ts";
 
+// Cloudflare finds the Durable Object class on the Worker's entry module.
+export { AiBudget } from "./ai-budget.ts";
+
 const FULL_SHELL_QUERY = "__oracle_full_shell";
 declare const __BUILD_COMMIT__: string;
-type V2Env = Env & TelemetryEnv & CouncilEnv & CommercialAdminEnv;
+type V2Env = Env & TelemetryEnv & CouncilEnv & CommercialAdminEnv & AiBudgetEnv;
 
 function responseWithBody(response: Response, body: string, contentType?: string): Response {
   const headers = new Headers(response.headers);
@@ -217,7 +222,9 @@ async function transformHtmlResponse(response: Response, request: Request): Prom
 }
 
 export default {
-  async fetch(request: Request, env: V2Env, ctx: ExecutionContext): Promise<Response> {
+  async fetch(request: Request, rawEnv: V2Env, ctx: ExecutionContext): Promise<Response> {
+    // Every route below, current and future, reaches Workers AI only through the daily spend limit.
+    const env: V2Env = { ...rawEnv, AI: guardAi(rawEnv) };
     const url = new URL(request.url);
     if (url.pathname === "/api/version" && request.method === "GET") {
       const commit = typeof __BUILD_COMMIT__ !== "undefined" ? __BUILD_COMMIT__ : "unknown";

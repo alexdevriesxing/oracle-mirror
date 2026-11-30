@@ -22,6 +22,17 @@ AMAZON_CREDENTIAL_VERSION = "3.1"
 AMAZON_PARTNER_TAG = "xelarindo-20"
 AMAZON_MARKETPLACE = "www.amazon.com"
 DAILY_ORACLE_TIMEZONE = "Europe/Amsterdam"
+# Workers AI neurons this site may use per UTC day (see src/ai-budget.ts). "0" switches AI off.
+AI_DAILY_NEURON_BUDGET = "7000"
+
+# One shared counter that enforces the limit above.
+[[durable_objects.bindings]]
+name = "AI_BUDGET"
+class_name = "AiBudget"
+
+[[migrations]]
+tag = "v1-ai-budget"
+new_sqlite_classes = ["AiBudget"]
 
 [triggers]
 crons = ["15 0 * * *"]

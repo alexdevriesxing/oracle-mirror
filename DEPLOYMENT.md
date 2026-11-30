@@ -91,6 +91,12 @@ npx wrangler deploy
 
 ## Rollback
 
+**The `v1-ai-budget` migration (daily AI limit, `src/ai-budget.ts`) changes how rollback works.**
+Cloudflare cannot roll back to a version from before a Durable Object migration, and a
+`git revert` that drops the `AiBudget` export or its migration is expected to fail to deploy.
+Fix forward instead and keep both. To switch AI off at once, set `AI_DAILY_NEURON_BUDGET = "0"`
+in `wrangler.toml` and push; every AI feature then answers with its written fallback.
+
 Cloudflare Dashboard → Workers & Pages → `oracle-mirror` → Deployments → a known
 good version → Rollback. Otherwise `git revert <bad commit>` and push to
 `master`, then re-check `/api/version`.

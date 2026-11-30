@@ -1811,7 +1811,7 @@ document.getElementById("btn-love-match")?.addEventListener("click", async () =>
       const resultHtml = `
         <div class="soulmate-vision-result">
           <h3 class="vision-title">Your Destined Encounter</h3>
-          <img src="${data.imageBase64}" alt="Your Soulmate Vision" class="vision-image" />
+          ${data.imageBase64 ? `<img src="${data.imageBase64}" alt="Your Soulmate Vision" class="vision-image" />` : ""}
           <div class="reading-body vision-body">
             ${formatResponse(data.response || data.message)}
           </div>
