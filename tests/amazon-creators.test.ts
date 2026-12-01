@@ -198,7 +198,7 @@ test("Bounties, Tarot Deck of the Week, Reading Library, and 12 guides are compl
   assert.equal(BOUNTY_OFFERS.length, 4);
   for (const offer of BOUNTY_OFFERS) {
     const attrs = bountyLinkAttributes(offer.amazonPath);
-    assert.equal(attrs.rel, "nofollow sponsored noopener noreferrer");
+    assert.equal(attrs.rel, "sponsored nofollow noopener");
     assert.match(attrs.href, /tag=xelarindo-20/);
   }
   assert.ok(BUYING_GUIDES.length >= 12);

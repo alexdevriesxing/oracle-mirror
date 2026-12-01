@@ -16,7 +16,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Magick of Lenormand Card Reading by Yasmeen Westwood & Kalliope Haratsidis. Published by Schiffer Publishing, Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Magick of Lenormand Card Reading by Yasmeen Westwood & Kalliope Haratsidis. Published by Schiffer Publishing, Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -37,7 +37,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Ultimate RPG Tarot Deck by Jon Taylor & Jef Aldrich. Published by Adams Media Corporation. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Ultimate RPG Tarot Deck by Jon Taylor & Jef Aldrich. Published by Adams Media Corporation. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -57,7 +57,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Language of Lenormand by Erika Robinson & Carrie Paris. Published by Red Wheel/Weiser. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Language of Lenormand by Erika Robinson & Carrie Paris. Published by Red Wheel/Weiser. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -79,7 +79,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Aether Creatures Oracle Cards by Teal Swan. Published by Watkins Media Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Aether Creatures Oracle Cards by Teal Swan. Published by Watkins Media Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -99,7 +99,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Lustrous Lenormand by Ciro Marchetti & Toni Savory. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Lustrous Lenormand by Ciro Marchetti & Toni Savory. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -120,7 +120,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Book of Tarot Decks by Sarah Bartlett. Published by Quarto Publishing Group UK. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Book of Tarot Decks by Sarah Bartlett. Published by Quarto Publishing Group UK. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -140,7 +140,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Advanced Tarot by Paul Fenton-Smith. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Advanced Tarot by Paul Fenton-Smith. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -160,7 +160,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Shadowland Lenormand by Monica Bodirsky. Published by Schiffer Publishing, Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Shadowland Lenormand by Monica Bodirsky. Published by Schiffer Publishing, Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -182,7 +182,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Kipper Oracle Cards by Alexandre Musruck. Published by Schiffer Publishing, Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Kipper Oracle Cards by Alexandre Musruck. Published by Schiffer Publishing, Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -204,7 +204,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Divine Abundance Oracle Cards by Tosha Silver & Fernanda Gonzalez. Published by Hay House, Incorporated. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Divine Abundance Oracle Cards by Tosha Silver & Fernanda Gonzalez. Published by Hay House, Incorporated. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -224,7 +224,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot Guide by Stefan Mager. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot Guide by Stefan Mager. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -244,7 +244,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Lenormand of Enchantment by Yasmeen Westwood & Kalliope. Published by Schiffer Publishing, Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Lenormand of Enchantment by Yasmeen Westwood & Kalliope. Published by Schiffer Publishing, Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -264,7 +264,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Radiant Rider-Waite Tarot by A. E. Waite & Virginijus Poshkus Pamela Colman Smith. Published by Penguin Random House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Radiant Rider-Waite Tarot by A. E. Waite & Virginijus Poshkus Pamela Colman Smith. Published by Penguin Random House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -285,7 +285,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Santa Muerte Tarot Deck by Fabio Listrani. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Santa Muerte Tarot Deck by Fabio Listrani. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -307,7 +307,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Wisdom of Tao Oracle Cards by Mei Jin L. Published by U.S. Games Systems, Incorporated. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Wisdom of Tao Oracle Cards by Mei Jin L. Published by U.S. Games Systems, Incorporated. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -329,7 +329,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Magical Dimensions Oracle Cards and Activators by Lightstar. Published by Schiffer Publishing, Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Magical Dimensions Oracle Cards and Activators by Lightstar. Published by Schiffer Publishing, Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -349,7 +349,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Modern Witchcraft Book of Tarot by Skye Alexander. Published by Adams Media. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Modern Witchcraft Book of Tarot by Skye Alexander. Published by Adams Media. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -369,7 +369,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Creative Tarot by Jessa Crispin. Published by Simon & Schuster, Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Creative Tarot by Jessa Crispin. Published by Simon & Schuster, Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -390,7 +390,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Impressionists Tarot Deck by Corrine Kenner & Arturo Picca. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Impressionists Tarot Deck by Corrine Kenner & Arturo Picca. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -410,7 +410,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Celtic Lenormand by Chlo McCracken. Published by U.S. Games Systems, Incorporated. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Celtic Lenormand by Chlo McCracken. Published by U.S. Games Systems, Incorporated. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -430,7 +430,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Ultimate Guide to the Rider Waite Tarot by Johannes Fiebig & Evelin Burger. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Ultimate Guide to the Rider Waite Tarot by Johannes Fiebig & Evelin Burger. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -450,7 +450,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Essential Lenormand by Rana George. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Essential Lenormand by Rana George. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -471,7 +471,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Fairy Lights Tarot Deck by Lo Scarabeo Staff & Lucia Mattioli. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Fairy Lights Tarot Deck by Lo Scarabeo Staff & Lucia Mattioli. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -491,7 +491,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Learning Lenormand by Marcus Katz & Tali Goodwin. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Learning Lenormand by Marcus Katz & Tali Goodwin. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -511,7 +511,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Lenormand Cartomancy by Butler, Christopher. Published by Schiffer Publishing, Limited. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Lenormand Cartomancy by Butler, Christopher. Published by Schiffer Publishing, Limited. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -531,7 +531,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Cartomancy with the Lenormand and the Tarot by Patrick Dunn. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Cartomancy with the Lenormand and the Tarot by Patrick Dunn. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -552,7 +552,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Gilded Tarot Deck by Ciro Marchetti. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Gilded Tarot Deck by Ciro Marchetti. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -574,7 +574,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Gateway Oracle Cards by Denise Linn. Published by Hay House, Incorporated. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Gateway Oracle Cards by Denise Linn. Published by Hay House, Incorporated. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -596,7 +596,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Psychic Tarot Oracle Cards by John Holland. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Psychic Tarot Oracle Cards by John Holland. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -618,7 +618,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Magical Messages from the Fairies Oracle Cards by Doreen Virtue. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Magical Messages from the Fairies Oracle Cards by Doreen Virtue. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -640,7 +640,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Wisdom of Avalon Oracle Cards by Colette Baron-Reid. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Wisdom of Avalon Oracle Cards by Colette Baron-Reid. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -662,7 +662,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Ascended Masters Oracle Cards by Doreen Virtue. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Ascended Masters Oracle Cards by Doreen Virtue. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -684,7 +684,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The 5 Keys to Happiness Oracle Cards by Gordon Smith & Dronma. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The 5 Keys to Happiness Oracle Cards by Gordon Smith & Dronma. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -704,7 +704,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Mystical Lenormand by Urban Trosch. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Mystical Lenormand by Urban Trosch. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -724,7 +724,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot Lenormand by Lo Scarabeo. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot Lenormand by Lo Scarabeo. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -746,7 +746,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Magical Unicorns Oracle Cards by Doreen Virtue. Published by HAY HOUSE (AILI). Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Magical Unicorns Oracle Cards by Doreen Virtue. Published by HAY HOUSE (AILI). ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -768,7 +768,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Magical unicorns oracle cards guidebook by Doreen Virtue. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Magical unicorns oracle cards guidebook by Doreen Virtue. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -790,7 +790,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Mind/Body Makeover Oracle Cards by Mona Lisa Schulz. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Mind/Body Makeover Oracle Cards by Mona Lisa Schulz. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -810,7 +810,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Feng Shui Tarot by Eileen Connolly & Peter Paul Connolly. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Feng Shui Tarot by Eileen Connolly & Peter Paul Connolly. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -831,7 +831,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Golden Tarot Deck by Kat Black. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Golden Tarot Deck by Kat Black. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -853,7 +853,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Archangel Oracle Cards by Doreen Virtue. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Archangel Oracle Cards by Doreen Virtue. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -875,7 +875,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Goddess Guidance Oracle Cards by Doreen Virtue. Published by Hay House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Goddess Guidance Oracle Cards by Doreen Virtue. Published by Hay House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -897,7 +897,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Universal Wisdom Oracle (Oracle Card Series) by Toni Carmine Salerno. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Universal Wisdom Oracle (Oracle Card Series) by Toni Carmine Salerno. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -917,7 +917,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Smart Girl's Guide to Tarot by Emmi Fredericks. Published by St. Martin's Griffin. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Smart Girl's Guide to Tarot by Emmi Fredericks. Published by St. Martin's Griffin. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -937,7 +937,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The girls' guide to tarot by Kathleen Olmstead. Published by Sterling Pub.. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The girls' guide to tarot by Kathleen Olmstead. Published by Sterling Pub.. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -957,7 +957,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Rider-Waite Tarot Deck--Braille Edition by Pamela Colman-Smith. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Rider-Waite Tarot Deck--Braille Edition by Pamela Colman-Smith. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -978,7 +978,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Egyptian Tarot Deck by C. Compe. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Egyptian Tarot Deck by C. Compe. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -998,7 +998,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Beginner's guide to tarot by Juliet Sharman-Burke. Published by St. Martin's Griffin. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Beginner's guide to tarot by Juliet Sharman-Burke. Published by St. Martin's Griffin. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1019,7 +1019,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Master Tarot Deck by Mario Montano. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Master Tarot Deck by Mario Montano. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1040,7 +1040,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Egyptian Tarot Deck by Lo Scarabeo. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Egyptian Tarot Deck by Lo Scarabeo. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1062,7 +1062,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Sibilla Oracle Cards by Lo Scarabeo. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Sibilla Oracle Cards by Lo Scarabeo. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1082,7 +1082,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot by Janina Renee. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot by Janina Renee. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1102,7 +1102,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Mastering the Tarot by Juliet Sharman-Burke. Published by Diane Pub Co. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Mastering the Tarot by Juliet Sharman-Burke. Published by Diane Pub Co. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1123,7 +1123,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot as your companion by Hajo Banzhaf & Elisa Hemmerlein. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot as your companion by Hajo Banzhaf & Elisa Hemmerlein. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1143,7 +1143,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Illustrated Guide To Tarot by Naomi Ozaniec. Published by Sterling. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Illustrated Guide To Tarot by Naomi Ozaniec. Published by Sterling. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1163,7 +1163,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Original Rider Waite Tarot Deck by A. E. Waite & Pamela Colman Smith. Published by Penguin Random House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Original Rider Waite Tarot Deck by A. E. Waite & Pamela Colman Smith. Published by Penguin Random House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1183,7 +1183,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Images of Rider-Waite Tarot Deck by U S Games Systems. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Images of Rider-Waite Tarot Deck by U S Games Systems. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1204,7 +1204,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Goddess Tarot Deck by Kris Waldherr. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Goddess Tarot Deck by Kris Waldherr. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1226,7 +1226,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Haindl rune oracle by Nigel Pennick. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Haindl rune oracle by Nigel Pennick. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1247,7 +1247,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Motherpeace Tarot by Karen Vogel & Vicki Noble. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Motherpeace Tarot by Karen Vogel & Vicki Noble. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1268,7 +1268,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Rock Art Tarot by Jerry Roelen. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Rock Art Tarot by Jerry Roelen. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1289,7 +1289,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Knapp-Hall Tarot Deck by Manly Palmer Hall. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Knapp-Hall Tarot Deck by Manly Palmer Hall. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1310,7 +1310,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Universal Tarot by Maxwell Miller. Published by Findhorn Press. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Universal Tarot by Maxwell Miller. Published by Findhorn Press. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1331,7 +1331,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Inspiration Tarot Deck by Patti Provo. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Inspiration Tarot Deck by Patti Provo. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1351,7 +1351,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Rider Waite Tarot Deck French by Pamela Colman Smith. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Rider Waite Tarot Deck French by Pamela Colman Smith. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1371,7 +1371,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot Total Rider Waite Tarot With Book by Gunter Hager. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot Total Rider Waite Tarot With Book by Gunter Hager. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1391,7 +1391,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Giant Rider Waite Tarot Cards by Arthur Edward Waite & Pamela Coleman-Smith. Published by Penguin Random House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Giant Rider Waite Tarot Cards by Arthur Edward Waite & Pamela Coleman-Smith. Published by Penguin Random House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1411,7 +1411,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Rider-Waite Tarot Deck Five Language by Pamela Colman Smith. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Rider-Waite Tarot Deck Five Language by Pamela Colman Smith. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1432,7 +1432,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tapestry Tarot Deck by Yvonne G. Jensen. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tapestry Tarot Deck by Yvonne G. Jensen. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1453,7 +1453,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Dreampower Tarot Deck by R. J. Stewart. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Dreampower Tarot Deck by R. J. Stewart. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1473,7 +1473,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot for beginners by P. Scott Hollander. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot for beginners by P. Scott Hollander. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1493,7 +1493,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Giant Rider-Waite Tarot Deck by Pamela Colman Smith & Arthur Edward Waite. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Giant Rider-Waite Tarot Deck by Pamela Colman Smith & Arthur Edward Waite. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1513,7 +1513,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Rider Waite Tarot Deck by Edward Arthur Waite. Published by Penguin Random House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Rider Waite Tarot Deck by Edward Arthur Waite. Published by Penguin Random House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1533,7 +1533,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Original Rider Waite Tarot Deck by Arthur Edward Waite & Pamela Coleman-Smith. Published by Penguin Random House. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Original Rider Waite Tarot Deck by Arthur Edward Waite & Pamela Coleman-Smith. Published by Penguin Random House. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1553,7 +1553,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Original Rider Waite Tarot Pack by Arthur Edward Waite. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Original Rider Waite Tarot Pack by Arthur Edward Waite. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1574,7 +1574,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Golden Dawn Tarot Deck by Robert Wang. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Golden Dawn Tarot Deck by Robert Wang. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1595,7 +1595,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Chinese Tarot Deck by Jui Guoliang & Stuart R. Kaplan. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Chinese Tarot Deck by Jui Guoliang & Stuart R. Kaplan. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1616,7 +1616,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Haindl Tarot Deck by Hermann Haindl. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Haindl Tarot Deck by Hermann Haindl. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1637,7 +1637,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Buckland Romani Tarot Deck by Raymond Buckland. Published by Llewellyn Publications. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Buckland Romani Tarot Deck by Raymond Buckland. Published by Llewellyn Publications. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1658,7 +1658,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Renaissance Tarot Deck by Brian Williams. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Renaissance Tarot Deck by Brian Williams. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1678,7 +1678,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The complete book of Tarot by Juliet Sharman-Burke. Published by St. Martin's Press. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The complete book of Tarot by Juliet Sharman-Burke. Published by St. Martin's Press. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1698,7 +1698,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Miniature Rider Waite Tarot Deck by Arthur Edward Waite. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Miniature Rider Waite Tarot Deck by Arthur Edward Waite. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1719,7 +1719,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Native American Tarot Deck (Religion and Spirituality) by J. A. Gonzalez. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Native American Tarot Deck (Religion and Spirituality) by J. A. Gonzalez. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1740,7 +1740,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Thoth Tarot Deck (Weiser Books Edition) by Aleister Crowley. Published by Weiser Books. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Thoth Tarot Deck (Weiser Books Edition) by Aleister Crowley. Published by Weiser Books. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1760,7 +1760,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Rider Waite Tarot by Arthur Edward Waite. Published by U.S. Games Systems. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Rider Waite Tarot by Arthur Edward Waite. Published by U.S. Games Systems. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1782,7 +1782,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Tarot and Oracle Card Reading for Dummies by Charles Harrington. Published by Wiley & Sons, Limited, John. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot and Oracle Card Reading for Dummies by Charles Harrington. Published by Wiley & Sons, Limited, John. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1802,7 +1802,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Living Lenormand by Eron Mazza & Matthew Venus. Published by Crossed Crow Books. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Living Lenormand by Eron Mazza & Matthew Venus. Published by Crossed Crow Books. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1823,7 +1823,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Here & Now Tarot Deck by Brandy Isadora. Published by Brandimar Publishing. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Here & Now Tarot Deck by Brandy Isadora. Published by Brandimar Publishing. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1843,7 +1843,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Your Tarot Guide by Melinda Lee Holm. Published by Ryland Peters & Small. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Your Tarot Guide by Melinda Lee Holm. Published by Ryland Peters & Small. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1864,7 +1864,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Lenormand Tarot Deck Meaning by גלי לוסי & Gali Lucy. Published by Gali Lucy. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Lenormand Tarot Deck Meaning by גלי לוסי & Gali Lucy. Published by Gali Lucy. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1886,7 +1886,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Mesoamerican Oracle Cards by Erika Buenaflor. Published by Realize Your Bliss. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Mesoamerican Oracle Cards by Erika Buenaflor. Published by Realize Your Bliss. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1908,7 +1908,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Energetic Alchemist Oracle by Yolanda Williams. Published by Yolanda Williams. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Energetic Alchemist Oracle by Yolanda Williams. Published by Yolanda Williams. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1928,7 +1928,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Understanding Tarot by Pam Richards. Published by Austin Macauley Publishers Ltd.. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Understanding Tarot by Pam Richards. Published by Austin Macauley Publishers Ltd.. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1949,7 +1949,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Harmony Tarot Deck by Harmony Nice. Published by Ebury Publishing. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Harmony Tarot Deck by Harmony Nice. Published by Ebury Publishing. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1971,7 +1971,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Illustrated Herbiary Oracle Cards by Maia Toll & Kate O'Hara. Published by Storey Publishing, LLC. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Illustrated Herbiary Oracle Cards by Maia Toll & Kate O'Hara. Published by Storey Publishing, LLC. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -1993,7 +1993,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Green Witch Oracle Cards by Cheralyn Darcey. Published by Rockpool Publishing. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Green Witch Oracle Cards by Cheralyn Darcey. Published by Rockpool Publishing. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2015,7 +2015,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Pure Magic Oracle by Andres Engracia & Judika Illes. Published by Rockpool Publishing. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Pure Magic Oracle by Andres Engracia & Judika Illes. Published by Rockpool Publishing. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2035,7 +2035,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot Guide by Stefan Mager. Published by Aracariaguides.com. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot Guide by Stefan Mager. Published by Aracariaguides.com. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2055,7 +2055,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Lenormand Basics by Gregory Lee White. Published by White Willow Press. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Lenormand Basics by Gregory Lee White. Published by White Willow Press. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2076,7 +2076,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Jane Austen Tarot Deck by Jacqui Oakley. Published by Crown Publishing Group. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Jane Austen Tarot Deck by Jacqui Oakley. Published by Crown Publishing Group. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2096,7 +2096,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "MAAT Tarot Guide Book by Julie Cuccia-Watts. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "MAAT Tarot Guide Book by Julie Cuccia-Watts. Published by Lulu Press, Inc.. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2116,7 +2116,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Fifth Spirit Tarot Guide by Charlie Claire Burgess. Published by Word Witch Tarot, The. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Fifth Spirit Tarot Guide by Charlie Claire Burgess. Published by Word Witch Tarot, The. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2136,7 +2136,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Key to the Tarot by A. E. Waite. Published by Ebury Publishing. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Key to the Tarot by A. E. Waite. Published by Ebury Publishing. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2156,7 +2156,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "9 Card Lenormand Reading by Sharan Arnold. Published by Independently Published. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "9 Card Lenormand Reading by Sharan Arnold. Published by Independently Published. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2176,7 +2176,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Reading the Tarot - the Ultimate Guide to the Rider Waite Tarot Cards by Shawna Blood. Published by 1359906 B.C. LTD.. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Reading the Tarot - the Ultimate Guide to the Rider Waite Tarot Cards by Shawna Blood. Published by 1359906 B.C. LTD.. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2198,7 +2198,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Angels and Ancestors Oracle Cards by Kyle Gray. Published by Hay House UK. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Angels and Ancestors Oracle Cards by Kyle Gray. Published by Hay House UK. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2220,7 +2220,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "How to Read Oracle Cards by Rebecca Hannah. Published by Independently Published. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "How to Read Oracle Cards by Rebecca Hannah. Published by Independently Published. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2240,7 +2240,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Ultimate Tarot Guide for Your Personal Tarot Journey by Amythyst Raine. Published by Independently Published. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Ultimate Tarot Guide for Your Personal Tarot Journey by Amythyst Raine. Published by Independently Published. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2260,7 +2260,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "The Art of Lenormand Reading by Alexandre Musruck. Published by Red Feather. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "The Art of Lenormand Reading by Alexandre Musruck. Published by Red Feather. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2280,7 +2280,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Lenormand Step by Step by Kendra Hurteau. Published by Independently Published. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Lenormand Step by Step by Kendra Hurteau. Published by Independently Published. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2302,7 +2302,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Health + Humanity Oracle Card Guidebook by Sarah E. Ouano. Published by Blurb. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Health + Humanity Oracle Card Guidebook by Sarah E. Ouano. Published by Blurb. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2324,7 +2324,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "seraphina-tarot-library",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Auset Egyptian Oracle Cards by Elisabeth Jensen. Published by Rockpool Publishing. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Auset Egyptian Oracle Cards by Elisabeth Jensen. Published by Rockpool Publishing. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2344,7 +2344,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "seraphina-tarot-library"
     ],
-    "summary": "Tarot Guide by Michelle Orlijan & Cary Pealer. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for tarot & oracle readers.",
+    "summary": "Tarot Guide by Michelle Orlijan & Cary Pealer. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for tarot & oracle readers.",
     "whyItFits": "Complements Oracle Mirror's free 78-card tarot and Lenormand realms with structured symbolic study.",
     "groundedNote": "Presented as a creative, cultural, and historical study edition—never a guarantee of fixed outcomes.",
     "artworkGlyph": "✦",
@@ -2364,7 +2364,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "How to Read and Interpret a Birth Chart by Laurie Farrington & Theresa Reed. Published by Red Wheel/Weiser. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "How to Read and Interpret a Birth Chart by Laurie Farrington & Theresa Reed. Published by Red Wheel/Weiser. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2384,7 +2384,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Courtney O'Reilly. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Courtney O'Reilly. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2404,7 +2404,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Nate Caradog & Nathaniel Craddock. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Nate Caradog & Nathaniel Craddock. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2424,7 +2424,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs - Aquarius by Taylor Moon. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs - Aquarius by Taylor Moon. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2444,7 +2444,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs - Sagittarius by Nate Caradog. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs - Sagittarius by Nate Caradog. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2464,7 +2464,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs - Gemini by Colin Bedell. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs - Gemini by Colin Bedell. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2484,7 +2484,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs - Taurus by Courtney O'Reilly. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs - Taurus by Courtney O'Reilly. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2504,7 +2504,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Alice Sparkly Kat. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Alice Sparkly Kat. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2524,7 +2524,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Bess Matassa. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Bess Matassa. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2544,7 +2544,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Gabrielle Moritz. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Gabrielle Moritz. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2564,7 +2564,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Danny Larkin. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Danny Larkin. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2584,7 +2584,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Taylor Moon. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Taylor Moon. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2604,7 +2604,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Jeff Hinshaw. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Jeff Hinshaw. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2624,7 +2624,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Colin Bedell. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Colin Bedell. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2644,7 +2644,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs (Harperessentials) by Diagram Group.. Published by HarperTorch. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs (Harperessentials) by Diagram Group.. Published by HarperTorch. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2664,7 +2664,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon Spells by Diane Ahlquist. Published by Adams Media Corporation. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon Spells by Diane Ahlquist. Published by Adams Media Corporation. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2684,7 +2684,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Sun & moon signs by Parker, Julia.. Published by Dorling Kindersley. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Sun & moon signs by Parker, Julia.. Published by Dorling Kindersley. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2704,7 +2704,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon wise by Daniel Pharr. Published by Llewellyn Publications. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon wise by Daniel Pharr. Published by Llewellyn Publications. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2724,7 +2724,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon-node astrology by Bruno Huber. Published by S. Weiser. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon-node astrology by Bruno Huber. Published by S. Weiser. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2744,7 +2744,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon Astrology by Teresa Dellbridge. Published by Octopus Publishing Group. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon Astrology by Teresa Dellbridge. Published by Octopus Publishing Group. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2764,7 +2764,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Liisa S. Vega Rivera. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Liisa S. Vega Rivera. Published by Lulu Press, Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2784,7 +2784,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Robert Johnson. Published by Jackson Denver. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Robert Johnson. Published by Jackson Denver. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2804,7 +2804,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "New Moon Astrology by Angela Grace. Published by Bowker. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New Moon Astrology by Angela Grace. Published by Bowker. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2824,7 +2824,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Chinese Zodiac Signs by Yi Wah. Published by Independently Published. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Chinese Zodiac Signs by Yi Wah. Published by Independently Published. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2844,7 +2844,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Be Your Own Moon Astrologer by Heather Roan Robbins. Published by Ryland Peters & Small. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Be Your Own Moon Astrologer by Heather Roan Robbins. Published by Ryland Peters & Small. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2866,7 +2866,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Astrology,Chinese Zodiac, and Relationships by 杨明亮 谭新政. Published by Blurb. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Astrology,Chinese Zodiac, and Relationships by 杨明亮 谭新政. Published by Blurb. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2886,7 +2886,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Inna Zimovec. Published by Independently Published. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Inna Zimovec. Published by Independently Published. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2908,7 +2908,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "New Astrology Taurus Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New Astrology Taurus Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2930,7 +2930,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "New Astrology Leo Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New Astrology Leo Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2952,7 +2952,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "New Astrology Capricorn Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New Astrology Capricorn Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2974,7 +2974,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "New Astrology Pisces Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New Astrology Pisces Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -2996,7 +2996,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "New Astrology Virgo Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New Astrology Virgo Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3018,7 +3018,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "New Astrology Libra Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New Astrology Libra Chinese and Western Zodiac Signs by Suzanne White. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3040,7 +3040,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Chinese Zodiac Coloring and Fun Facts : Zodiac Animals, Horoscopes and Astrology; Anti-Stress Coloring by Florabella Publishing. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Chinese Zodiac Coloring and Fun Facts : Zodiac Animals, Horoscopes and Astrology; Anti-Stress Coloring by Florabella Publishing. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3060,7 +3060,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Natal Chart Notebook by White Publications. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Natal Chart Notebook by White Publications. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3080,7 +3080,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Investigating and Understanding the Natal Chart by Mariya De Burgh. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Investigating and Understanding the Natal Chart by Mariya De Burgh. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3100,7 +3100,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Compatibility of Zodiac Signs by Baldev Bhatia. Published by Independently Published. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Compatibility of Zodiac Signs by Baldev Bhatia. Published by Independently Published. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3120,7 +3120,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Insight of Zodiac Sign by Sanjay Kumar Gupta. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Insight of Zodiac Sign by Sanjay Kumar Gupta. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3140,7 +3140,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "How You'll Do Everything Based on Your Zodiac Sign by Chrissy Stockton. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "How You'll Do Everything Based on Your Zodiac Sign by Chrissy Stockton. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3160,7 +3160,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "All about Zodiac Sign Gemini by S. P. Bhagat. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "All about Zodiac Sign Gemini by S. P. Bhagat. Published by Lulu Press, Inc.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3180,7 +3180,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Astrology and Zodiac Signs by Andrew Cozyn. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Astrology and Zodiac Signs by Andrew Cozyn. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3200,7 +3200,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Hanne Klein. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Hanne Klein. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3220,7 +3220,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Astrology Secrets of the Moon by Patsy Bennett. Published by Rockpool Publishing. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Astrology Secrets of the Moon by Patsy Bennett. Published by Rockpool Publishing. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3240,7 +3240,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Basics of Zodiac Signs by Kara Saunders. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Basics of Zodiac Signs by Kara Saunders. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3262,7 +3262,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Chinese zodiac by Isabella Alston. Published by TAJ International. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Chinese zodiac by Isabella Alston. Published by TAJ International. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3284,7 +3284,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Jade Emperor : a Chinese Zodiac Myth by Anita Yasuda & Jok. Published by Magic Wagon. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Jade Emperor : a Chinese Zodiac Myth by Anita Yasuda & Jok. Published by Magic Wagon. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3306,7 +3306,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Chinese zodiac animals by Sanmu Tang. Published by Better Link Press. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Chinese zodiac animals by Sanmu Tang. Published by Better Link Press. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3326,7 +3326,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon phase astrology by Raven Kaldera. Published by Destiny Books. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon phase astrology by Raven Kaldera. Published by Destiny Books. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3346,7 +3346,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Secrets of Moon Astrology by Teresa Moorey. Published by Godsfield. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Secrets of Moon Astrology by Teresa Moorey. Published by Godsfield. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3366,7 +3366,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Sydney Omarr's sun, moon, and you by Phyllis Vega. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Sydney Omarr's sun, moon, and you by Phyllis Vega. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3386,7 +3386,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon astrology for lovers by Michael Geary. Published by Thorsons. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon astrology for lovers by Michael Geary. Published by Thorsons. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3406,7 +3406,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Your secret moon by Anne Christie. Published by Sterling Pub.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Your secret moon by Anne Christie. Published by Sterling Pub.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3426,7 +3426,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "New moon astrology by Jan Spiller. Published by Bantam Books. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "New moon astrology by Jan Spiller. Published by Bantam Books. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3446,7 +3446,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Sun & moon signs by Marisa St. Clair. Published by Bookmart. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Sun & moon signs by Marisa St. Clair. Published by Bookmart. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3468,7 +3468,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The Animals of the Chinese Zodiac by Susan Whitfield. Published by Crocodile Books. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "The Animals of the Chinese Zodiac by Susan Whitfield. Published by Crocodile Books. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3490,7 +3490,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Mythological creatures and the Chinese zodiac in origami by John Montroll. Published by Dover Publications. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Mythological creatures and the Chinese zodiac in origami by John Montroll. Published by Dover Publications. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3512,7 +3512,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Story of the Chinese Zodiac by M. Chang. Published by Pan Asian Pubns. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Story of the Chinese Zodiac by M. Chang. Published by Pan Asian Pubns. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3532,7 +3532,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon Signs for Lovers by Carole Golder. Published by Holt & Company, Henry. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon Signs for Lovers by Carole Golder. Published by Holt & Company, Henry. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3552,7 +3552,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Zodiac Signs by Frederick Goodman. Published by Pub Marketing Service. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Zodiac Signs by Frederick Goodman. Published by Pub Marketing Service. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3572,7 +3572,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Chinese Zodiac Signs by Arrow. Published by Arrow Books Ltd. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Chinese Zodiac Signs by Arrow. Published by Arrow Books Ltd. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3592,7 +3592,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Chinese zodiac signs by Catherine Aubier. Published by Treasure. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Chinese zodiac signs by Catherine Aubier. Published by Treasure. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3614,7 +3614,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The Chinese animal zodiac by Carlyle A. Pushong. Published by Regency Press. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "The Chinese animal zodiac by Carlyle A. Pushong. Published by Regency Press. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3634,7 +3634,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Moon Signs by Sybil Leek. Published by MacMillan. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Moon Signs by Sybil Leek. Published by MacMillan. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3656,7 +3656,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The rat, the ox, and the zodiac by Dorothy Van Woerkom. Published by Crown Publishers. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "The rat, the ox, and the zodiac by Dorothy Van Woerkom. Published by Crown Publishers. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3678,7 +3678,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Chinese zodiac book by Kim Hai Song. Published by Biplane Productions. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Chinese zodiac book by Kim Hai Song. Published by Biplane Productions. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -3699,7 +3699,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Little Bit of Lucid Dreaming by Cyrena Lee. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Little Bit of Lucid Dreaming by Cyrena Lee. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3720,7 +3720,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming Made Easy by Charlie Morley. Published by Hay House UK, Limited. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming Made Easy by Charlie Morley. Published by Hay House UK, Limited. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3741,7 +3741,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming by Charlie Morley. Published by Hay House, Incorporated. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming by Charlie Morley. Published by Hay House, Incorporated. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3761,7 +3761,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Interpretation for Beginners by Diane Brandon. Published by Llewellyn Publications. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Interpretation for Beginners by Diane Brandon. Published by Llewellyn Publications. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3781,7 +3781,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The Love, Sex, and Relationship Dream Dictionary by Kelly Sullivan Walden. Published by Fair Winds Press. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The Love, Sex, and Relationship Dream Dictionary by Kelly Sullivan Walden. Published by Fair Winds Press. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3802,7 +3802,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The everything lucid dreaming book by Michael R. Hathaway. Published by Adams Media, c2012.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The everything lucid dreaming book by Michael R. Hathaway. Published by Adams Media, c2012.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3823,7 +3823,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming by Robert Waggoner. Published by Brilliance Audio. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming by Robert Waggoner. Published by Brilliance Audio. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3843,7 +3843,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The complete idiot's guide dream dictionary by Eve Adamson. Published by Alpha Books. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The complete idiot's guide dream dictionary by Eve Adamson. Published by Alpha Books. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3864,7 +3864,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid dreaming for beginners by Mark McElroy. Published by Llewellyn Publications. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid dreaming for beginners by Mark McElroy. Published by Llewellyn Publications. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3884,7 +3884,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The New American dream dictionary by Joan Seaman. Published by New American Library. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The New American dream dictionary by Joan Seaman. Published by New American Library. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3904,7 +3904,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Complete Dream Dictionary by Trish MacGregor & Rob MacGregor. Published by Adams Media Corporation. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Complete Dream Dictionary by Trish MacGregor & Rob MacGregor. Published by Adams Media Corporation. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3924,7 +3924,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Gypsy dream dictionary by Raymond Buckland. Published by Llewellyn Publications. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Gypsy dream dictionary by Raymond Buckland. Published by Llewellyn Publications. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3944,7 +3944,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Interpretation by David F. Melbourne & Keith Hearne. Published by Sterling Pub Co Inc. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Interpretation by David F. Melbourne & Keith Hearne. Published by Sterling Pub Co Inc. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3964,7 +3964,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The illustrated dream dictionary by Russell Grant. Published by Sterling. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The illustrated dream dictionary by Russell Grant. Published by Sterling. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -3984,7 +3984,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Illustrated Dream Dictionary by Russell Grant. Published by Virgin Books. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Illustrated Dream Dictionary by Russell Grant. Published by Virgin Books. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4005,7 +4005,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid dreams in 30 days by Keith Harary. Published by Aquarian. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid dreams in 30 days by Keith Harary. Published by Aquarian. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4025,7 +4025,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The way of the dream by Marie-Louise von Franz & Marie-Louise von Franz. Published by Shambhala. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The way of the dream by Marie-Louise von Franz & Marie-Louise von Franz. Published by Shambhala. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4045,7 +4045,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Dictionary by Theresa Cheung. Published by Printers Row Publishing Group. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Dictionary by Theresa Cheung. Published by Printers Row Publishing Group. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4065,7 +4065,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Let Her Dream by Marlene Miles. Published by Freshwater Press. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Let Her Dream by Marlene Miles. Published by Freshwater Press. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4085,7 +4085,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Interpretation Made Simple by Praying Medic & Denise Hayes. Published by Inkity Press. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Interpretation Made Simple by Praying Medic & Denise Hayes. Published by Inkity Press. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4105,7 +4105,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The Dream Dictionary by Lauren Lingard. Published by Ingram Publishing. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The Dream Dictionary by Lauren Lingard. Published by Ingram Publishing. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4125,7 +4125,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4145,7 +4145,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by George Radians. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by George Radians. Published by Lulu Press, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4165,7 +4165,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Davina Gray. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Davina Gray. Published by Lulu Press, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4185,7 +4185,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4205,7 +4205,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4225,7 +4225,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Chase Malone. Published by Lulu Press, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4246,7 +4246,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming by Zara L. Nooring. Published by GBDR Press. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming by Zara L. Nooring. Published by GBDR Press. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4267,7 +4267,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dream Master Guide by Lucid Dreaming. Published by Independently Published. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dream Master Guide by Lucid Dreaming. Published by Independently Published. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4288,7 +4288,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming by Zainurrahman. Published by Independently Published. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming by Zainurrahman. Published by Independently Published. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4308,7 +4308,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Dream Dream Diary. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Dream Dream Diary. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4328,7 +4328,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Dream Journal. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Dream Journal. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4348,7 +4348,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "My Dream Journal by The Happy The Happy Journals. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "My Dream Journal by The Happy The Happy Journals. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4368,7 +4368,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "My Dream Journal by Tara Kachaturoff. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "My Dream Journal by Tara Kachaturoff. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4388,7 +4388,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal Diary by Dream Journal Designs. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal Diary by Dream Journal Designs. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4408,7 +4408,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Psychology by Sigmund Freud. Published by Independently Published. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Psychology by Sigmund Freud. Published by Independently Published. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4428,7 +4428,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Dictionary by Joseph Quist. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Dictionary by Joseph Quist. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4448,7 +4448,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Eleanor Eleanor Vargas & Dream Journal Dream Journal Beginner. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Eleanor Eleanor Vargas & Dream Journal Dream Journal Beginner. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4468,7 +4468,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Dream Journal Dream Journal Pro. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Dream Journal Dream Journal Pro. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4488,7 +4488,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Meagan Watkins. Published by Independently Published. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Meagan Watkins. Published by Independently Published. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4509,7 +4509,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Prophetic Dreams or Lucid Dreaming by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Prophetic Dreams or Lucid Dreaming by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4530,7 +4530,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Prophetic Dreams or Lucid Dreaming by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Prophetic Dreams or Lucid Dreaming by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4550,7 +4550,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Nichole Haines & Dima Galdin. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Nichole Haines & Dima Galdin. Published by Lulu Press, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4570,7 +4570,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Journal by Genevieve Purdy. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Journal by Genevieve Purdy. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4591,7 +4591,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Prophetic Dreams or Lucid Dreaming by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Prophetic Dreams or Lucid Dreaming by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4612,7 +4612,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming. Secrets of the Ancients by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming. Secrets of the Ancients by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4633,7 +4633,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream yoga by Andrew Holecek. Published by Sounds True. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream yoga by Andrew Holecek. Published by Sounds True. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4654,7 +4654,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming Secrets of the Ancients by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming Secrets of the Ancients by Victoria Socolova. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4674,7 +4674,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The young adult's guide to dream interpretation by Atlantic Publishing Group. Published by Atlantic Publishing Group, Inc.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The young adult's guide to dream interpretation by Atlantic Publishing Group. Published by Atlantic Publishing Group, Inc.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4695,7 +4695,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid dreaming, plain and simple by Robert Waggoner. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid dreaming, plain and simple by Robert Waggoner. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4716,7 +4716,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "How to Lucid Dream by Theo Wahl. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "How to Lucid Dream by Theo Wahl. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4737,7 +4737,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "A Field Guide to Lucid Dreaming by Dylan Tuccillo. Published by HighBridge Audio. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "A Field Guide to Lucid Dreaming by Dylan Tuccillo. Published by HighBridge Audio. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4758,7 +4758,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid Dreaming by Celia and McCreery Green. Published by Taylor & Francis Group. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid Dreaming by Celia and McCreery Green. Published by Taylor & Francis Group. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4778,7 +4778,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Christian Dream Interpretation Christian Dream Dictionary by Brenda McDonald. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Christian Dream Interpretation Christian Dream Dictionary by Brenda McDonald. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4798,7 +4798,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Dictionary by Gustavus Hindman Miller. Published by Andrews UK Ltd.. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Dictionary by Gustavus Hindman Miller. Published by Andrews UK Ltd.. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4819,7 +4819,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid dreaming by Pamela Ball. Published by Arcturus. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid dreaming by Pamela Ball. Published by Arcturus. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4840,7 +4840,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid dreaming by Robert Waggoner. Published by Moment Point Press. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid dreaming by Robert Waggoner. Published by Moment Point Press. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4861,7 +4861,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Lucid dreaming by Stephen LaBerge. Published by Sounds True. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Lucid dreaming by Stephen LaBerge. Published by Sounds True. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4882,7 +4882,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The Lucid Dreaming by Lisa Morton. Published by Bad Moon Books. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The Lucid Dreaming by Lisa Morton. Published by Bad Moon Books. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4902,7 +4902,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dream Dictionary For Dummies (For Dummies (Psychology & Self Help)) by Penney Peirce. Published by For Dummies. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Dream Dictionary For Dummies (For Dummies (Psychology & Self Help)) by Penney Peirce. Published by For Dummies. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4922,7 +4922,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The complete dream dictionary by Pamela Ball. Published by Arcturus. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The complete dream dictionary by Pamela Ball. Published by Arcturus. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4942,7 +4942,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The dream dictionary from A to Z by Theresa Francis-Cheung. Published by Barnes & Noble. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The dream dictionary from A to Z by Theresa Francis-Cheung. Published by Barnes & Noble. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4962,7 +4962,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Complete Illustrated Encyclopedia of Symbols, Signs & Dream Interpretation by Richard Craze. Published by Lorenz Books. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Complete Illustrated Encyclopedia of Symbols, Signs & Dream Interpretation by Richard Craze. Published by Lorenz Books. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -4982,7 +4982,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "Bedside Dream Dictionary by Silvana Amar. Published by Skyhorse Publishing Company, Incorporated. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "Bedside Dream Dictionary by Silvana Amar. Published by Skyhorse Publishing Company, Incorporated. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -5002,7 +5002,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "morpheus-vey-dream-library"
     ],
-    "summary": "The Beginner's Guide to Dream Interpretation (Beginner's) by Clarissa Pinkola Estés. Published by Sounds True. Independently verified ISBN-10 edition for dream & journaling readers.",
+    "summary": "The Beginner's Guide to Dream Interpretation (Beginner's) by Clarissa Pinkola Estés. Published by Sounds True. ISBN-10 edition listed for dream & journaling readers.",
     "whyItFits": "Connects with Morpheus Vey's Dream Library for reflective morning journaling and depth-psychology study.",
     "groundedNote": "Designed for creative reflection and personal insight rather than literal dream prediction.",
     "artworkGlyph": "☾",
@@ -5022,7 +5022,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Gemstone and Crystal Magic by Gerina Dunwich. Published by Red Wheel/Weiser. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Gemstone and Crystal Magic by Gerina Dunwich. Published by Red Wheel/Weiser. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5043,7 +5043,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Creative Drawing : Symbols and Sacred Geometry by Ana Victoria Calderon. Published by Quarto Publishing Group USA. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Creative Drawing : Symbols and Sacred Geometry by Ana Victoria Calderon. Published by Quarto Publishing Group USA. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5063,7 +5063,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Practical Guide to Crystal Healing by Simon Lilly & Sue Lilly. Published by Watkins Media Limited. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Practical Guide to Crystal Healing by Simon Lilly & Sue Lilly. Published by Watkins Media Limited. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5083,7 +5083,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Crystal Gemstone and Minerals Guide by Stefan Mager. Published by Llewellyn Publications. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Crystal Gemstone and Minerals Guide by Stefan Mager. Published by Llewellyn Publications. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5103,7 +5103,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Palmistry Bible by Jane Struthers. Published by Sterling. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "The Palmistry Bible by Jane Struthers. Published by Sterling. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5123,7 +5123,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Crystal & gem by R. F. Symes & R Harding. Published by Knopf. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Crystal & gem by R. F. Symes & R Harding. Published by Knopf. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5144,7 +5144,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Little Book of Sacred Geometry by Astrid Carvel. Published by Summersdale Publishers. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Little Book of Sacred Geometry by Astrid Carvel. Published by Summersdale Publishers. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5164,7 +5164,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Illustrated Chirology Palmistry and Hand Reading by Jennifer Hirsch. Published by Spiritually Mindful LLC. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Illustrated Chirology Palmistry and Hand Reading by Jennifer Hirsch. Published by Spiritually Mindful LLC. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5184,7 +5184,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Practical Palmistry; or, Hand Reading Simplified by C. de Saint-Germain. Published by Creative Media Partners, LLC. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Practical Palmistry; or, Hand Reading Simplified by C. de Saint-Germain. Published by Creative Media Partners, LLC. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5205,7 +5205,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Sacred Geometry Graph Paper : Single-Sided by Sacred Press. Published by Independently Published. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Sacred Geometry Graph Paper : Single-Sided by Sacred Press. Published by Independently Published. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5226,7 +5226,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Shapes and Symbols of Sacred Geometry, a Pocket Reference Book by Debbie Brewer. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Shapes and Symbols of Sacred Geometry, a Pocket Reference Book by Debbie Brewer. Published by Lulu Press, Inc.. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5247,7 +5247,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Shapes and Symbols of Sacred Geometry, a Pocket Reference Book by Debbie Brewer. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Shapes and Symbols of Sacred Geometry, a Pocket Reference Book by Debbie Brewer. Published by Lulu Press, Inc.. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5267,7 +5267,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Chirology - Hand Reading - Palmistry - GOD GIVEN GLYPHS - Fingerprints by Jennifer Hirsch. Published by Independently Published. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Chirology - Hand Reading - Palmistry - GOD GIVEN GLYPHS - Fingerprints by Jennifer Hirsch. Published by Independently Published. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5287,7 +5287,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The art and science of hand reading by Ellen Goldberg. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "The art and science of hand reading by Ellen Goldberg. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5307,7 +5307,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Art and Science of Hand Reading by Dorian Bergen & Ellen Goldberg. Published by Destiny Books. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "The Art and Science of Hand Reading by Dorian Bergen & Ellen Goldberg. Published by Destiny Books. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5327,7 +5327,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Crystal Guide by Cindy Walker. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Crystal Guide by Cindy Walker. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5348,7 +5348,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Sacred Geometry and Spiritual Symbolism by Donald B. Carroll. Published by A. R. E. Press. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Sacred Geometry and Spiritual Symbolism by Donald B. Carroll. Published by A. R. E. Press. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5368,7 +5368,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Palmistry Book by Roz Levine. Published by Printers Row Publishing Group. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Palmistry Book by Roz Levine. Published by Printers Row Publishing Group. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5388,7 +5388,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Hands and How to Read Them - Teach Yourself the Basics of Palmistry by Madame Fabia. Published by Read Books. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Hands and How to Read Them - Teach Yourself the Basics of Palmistry by Madame Fabia. Published by Read Books. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5408,7 +5408,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "From an agate to a zircon a comprehensive guide to- gemstone & crystal power by Robert W. Wood. Published by Rosewood Pub.. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "From an agate to a zircon a comprehensive guide to- gemstone & crystal power by Robert W. Wood. Published by Rosewood Pub.. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5429,7 +5429,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "BOOK of DAYS : the Sacred Geometry Paintings Daily Oracle and Master Almanac 2012 by David English. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "BOOK of DAYS : the Sacred Geometry Paintings Daily Oracle and Master Almanac 2012 by David English. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5449,7 +5449,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Palmistry - the Art of Reading the Hand by Anon. Published by Read Books. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Palmistry - the Art of Reading the Hand by Anon. Published by Read Books. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5469,7 +5469,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Crystal and gemstone divination by Gail A. Butler. Published by Gem Guides Book Co.. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Crystal and gemstone divination by Gail A. Butler. Published by Gem Guides Book Co.. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5489,7 +5489,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Palmistry by Johnny Fincham. Published by O Books. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Palmistry by Johnny Fincham. Published by O Books. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5509,7 +5509,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Seward's Palmistry by A. F. Seward. Published by Kessinger Publishing, LLC. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Seward's Palmistry by A. F. Seward. Published by Kessinger Publishing, LLC. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5529,7 +5529,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Amazing You Face & Hand Reading (Amazing You S.) by Theresa Cheung. Published by Hodder Children's Books. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Amazing You Face & Hand Reading (Amazing You S.) by Theresa Cheung. Published by Hodder Children's Books. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5549,7 +5549,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Chinese palmistry by Henning Hai Lee Yang. Published by Vega. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Chinese palmistry by Henning Hai Lee Yang. Published by Vega. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5570,7 +5570,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Sacred Geometry by Miranda Lundy. Published by Bloomsbury USA. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Sacred Geometry by Miranda Lundy. Published by Bloomsbury USA. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5590,7 +5590,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Chinese Face and Hand Reading (Chinese Popular Classics) by Martin Palmer & Joanne O'Brien. Published by Piatkus Books. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Chinese Face and Hand Reading (Chinese Popular Classics) by Martin Palmer & Joanne O'Brien. Published by Piatkus Books. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5610,7 +5610,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Complete Illustrated Guide to Palmistry by Peter West. Published by Element Books Ltd.. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "The Complete Illustrated Guide to Palmistry by Peter West. Published by Element Books Ltd.. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5631,7 +5631,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Sacred Geometry of Genesis and the Alphabet by Stan Tenen. Published by Sounds True, Incorporated. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Sacred Geometry of Genesis and the Alphabet by Stan Tenen. Published by Sounds True, Incorporated. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5651,7 +5651,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Learn hand reading the easy way by M. Katakkar. Published by UBSPD. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Learn hand reading the easy way by M. Katakkar. Published by UBSPD. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5671,7 +5671,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The art of hand reading by Lori Reid. Published by DK Pub.. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "The art of hand reading by Lori Reid. Published by DK Pub.. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5691,7 +5691,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Understanding Palmistry by Mary Anderson. Published by Diane Pub Co. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Understanding Palmistry by Mary Anderson. Published by Diane Pub Co. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5711,7 +5711,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The New Palmistry by Judith Hipskind. Published by Jaico Publishing House. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "The New Palmistry by Judith Hipskind. Published by Jaico Publishing House. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5731,7 +5731,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Palmistry How to Master it? by Dayanand. Published by South Asia Books. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Palmistry How to Master it? by Dayanand. Published by South Asia Books. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5752,7 +5752,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Alphabet of the Heart : Sacred Geometry by Daniel Winter. Published by Crystal Hill Multimedia. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Alphabet of the Heart : Sacred Geometry by Daniel Winter. Published by Crystal Hill Multimedia. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5772,7 +5772,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Understanding palmistry by Mary Anderson. Published by Aquarian. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Understanding palmistry by Mary Anderson. Published by Aquarian. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5792,7 +5792,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Benham book of palmistry by William G. Benham. Published by Borgo Press. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "The Benham book of palmistry by William G. Benham. Published by Borgo Press. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5812,7 +5812,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Crystal therapeutics by Ojela Frank. Published by Holistic Health Works. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Crystal therapeutics by Ojela Frank. Published by Holistic Health Works. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5833,7 +5833,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Sacred geometry by Nigel Pennick. Published by Harper & Row. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Sacred geometry by Nigel Pennick. Published by Harper & Row. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -5853,7 +5853,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by Sean Michael Wilson & William Scott Wilson. Published by Shambhala Publications, Incorporated. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by Sean Michael Wilson & William Scott Wilson. Published by Shambhala Publications, Incorporated. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -5873,7 +5873,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao te ching by 老子. Published by Shambhala. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao te ching by 老子. Published by Shambhala. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -5893,7 +5893,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by D. C. Lau. Published by Penguin Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by D. C. Lau. Published by Penguin Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -5913,7 +5913,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I Ching by Cheng Yi. Published by Shambhala Publications, Incorporated. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I Ching by Cheng Yi. Published by Shambhala Publications, Incorporated. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -5933,7 +5933,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching Journal by Stephen Mitchell. Published by Chronicle Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching Journal by Stephen Mitchell. Published by Chronicle Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -5953,7 +5953,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Esoteric rune magic by D. Jason Cooper. Published by Llewellyn Publications. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Esoteric rune magic by D. Jason Cooper. Published by Llewellyn Publications. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -5973,7 +5973,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao te ching by 老子 & Yang Peng. Published by HarperCollins. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao te ching by 老子 & Yang Peng. Published by HarperCollins. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -5993,7 +5993,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by Stephen Mitchell. Published by HarperCollins Publishers. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by Stephen Mitchell. Published by HarperCollins Publishers. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6013,7 +6013,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "TheI  Ching of the Goddess by Barbara G. Walker. Published by Harper & Row. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "TheI  Ching of the Goddess by Barbara G. Walker. Published by Harper & Row. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6033,7 +6033,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "T'ai chi ch'uan and i ching by Da Liu. Published by Harper & Row. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "T'ai chi ch'uan and i ching by Da Liu. Published by Harper & Row. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6053,7 +6053,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Elder Futhark by Joseph Hopkins & Jacqui Alberts Lund. Published by Hyldyr, LLC. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Elder Futhark by Joseph Hopkins & Jacqui Alberts Lund. Published by Hyldyr, LLC. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6073,7 +6073,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Paganism by Mari Silva. Published by Byzine. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Paganism by Mari Silva. Published by Byzine. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6094,7 +6094,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Mythology by Andre Paolin. Published by M.Y Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Mythology by Andre Paolin. Published by M.Y Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6114,7 +6114,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Magic and Divination Using Elder Futhark Runes by D. Brewer. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Magic and Divination Using Elder Futhark Runes by D. Brewer. Published by Lulu Press, Inc.. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6135,7 +6135,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Paganism for Beginners by History Brought Alive. Published by Swain, Thomas William. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Paganism for Beginners by History Brought Alive. Published by Swain, Thomas William. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6156,7 +6156,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Paganism for Beginners by Odin Keltoi. Published by Indy Pub. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Paganism for Beginners by Odin Keltoi. Published by Indy Pub. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6176,7 +6176,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Divine Feminine Tao Te Ching by Rosemarie Anderson. Published by Inner Traditions International, Limited. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Divine Feminine Tao Te Ching by Rosemarie Anderson. Published by Inner Traditions International, Limited. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6196,7 +6196,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Eternal Tao Te Ching by Benjamin Hoff. Published by Abrams, Inc.. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Eternal Tao Te Ching by Benjamin Hoff. Published by Abrams, Inc.. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6216,7 +6216,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Magic & Runes by History Brought Alive. Published by Swain, Thomas William. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Magic & Runes by History Brought Alive. Published by Swain, Thomas William. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6236,7 +6236,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Magic and Runes by History Brought Alive. Published by Swain, Thomas William. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Magic and Runes by History Brought Alive. Published by Swain, Thomas William. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6256,7 +6256,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Mythology, Vikings, Magic & Runes by History Brought Alive. Published by Swain, Thomas William. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Mythology, Vikings, Magic & Runes by History Brought Alive. Published by Swain, Thomas William. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6276,7 +6276,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Elder Futhark Rune Manual by Dylon Lawrence. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Elder Futhark Rune Manual by Dylon Lawrence. Published by Lulu Press, Inc.. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6296,7 +6296,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Occult I Ching by Maja D'Aoust. Published by Inner Traditions International, Limited. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Occult I Ching by Maja D'Aoust. Published by Inner Traditions International, Limited. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6316,7 +6316,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by 老子. Published by Independently Published. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by 老子. Published by Independently Published. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6336,7 +6336,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Runes Handbook by Brittany Nightshade. Published by Independently Published. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Runes Handbook by Brittany Nightshade. Published by Independently Published. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6356,7 +6356,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I CHING PAINTINGS by Barry Fishman. Published by Blurb. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I CHING PAINTINGS by Barry Fishman. Published by Blurb. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6376,7 +6376,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching Brahman by Ashwini Kumar Aggarwal. Published by Devotees of Sri Sri Ravi Shankar Ashram. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching Brahman by Ashwini Kumar Aggarwal. Published by Devotees of Sri Sri Ravi Shankar Ashram. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6397,7 +6397,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "Norse Mythology by C. C. McKenzie. Published by Independently Published. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Norse Mythology by C. C. McKenzie. Published by Independently Published. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6417,7 +6417,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by Wayne Wang. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by Wayne Wang. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6437,7 +6437,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by Peter Fritz Walter & Lao -tzu. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by Peter Fritz Walter & Lao -tzu. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6457,7 +6457,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Practicing the Tao Te Ching by Solala Towler. Published by Sounds True, Incorporated. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Practicing the Tao Te Ching by Solala Towler. Published by Sounds True, Incorporated. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6477,7 +6477,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by 老子. Published by Counterpoint Press. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by 老子. Published by Counterpoint Press. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6497,7 +6497,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I ching = by John Minford. Published by Viking Adult. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I ching = by John Minford. Published by Viking Adult. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6517,7 +6517,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by Gustav Wik. Published by Independently Published. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by Gustav Wik. Published by Independently Published. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6537,7 +6537,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Couple's Tao Te Ching by William Martin & Hank Tusinski. Published by Hachette Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Couple's Tao Te Ching by William Martin & Hank Tusinski. Published by Hachette Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6557,7 +6557,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by 老子. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by 老子. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6577,7 +6577,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I Ching by Hilary Barrett. Published by Arcturus Publishing. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I Ching by Hilary Barrett. Published by Arcturus Publishing. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6597,7 +6597,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The I ching by Peggy Jones. Published by Karnac Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The I ching by Peggy Jones. Published by Karnac Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6617,7 +6617,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Legend of Lao Tzu and the Tao Te Ching by Demi. Published by Margaret K. McElderry. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Legend of Lao Tzu and the Tao Te Ching by Demi. Published by Margaret K. McElderry. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6637,7 +6637,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by Derek Lin & Lama Surya Das. Published by LongHill Partners, Incorporated. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by Derek Lin & Lama Surya Das. Published by LongHill Partners, Incorporated. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6657,7 +6657,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The secret teachings of the Tao te ching by Mantak Chia. Published by Destiny Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The secret teachings of the Tao te ching by Mantak Chia. Published by Destiny Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6677,7 +6677,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The Tao Te Ching by Daniel R. Condron. Published by SOM Publishing. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The Tao Te Ching by Daniel R. Condron. Published by SOM Publishing. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6697,7 +6697,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The complete idiot's guide to the I ching by Elizabeth Moran & Master Joseph Yu. Published by Alpha. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The complete idiot's guide to the I ching by Elizabeth Moran & Master Joseph Yu. Published by Alpha. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6717,7 +6717,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The parent's Tao te ching by William Martin. Published by Marlowe. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The parent's Tao te ching by William Martin. Published by Marlowe. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6737,7 +6737,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The couple's Tao te ching by William Martin & Hugh Prather. Published by Marlowe & Co.. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The couple's Tao te ching by William Martin & Hugh Prather. Published by Marlowe & Co.. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6757,7 +6757,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The complete I ching by Alfred Huang. Published by Inner Traditions. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The complete I ching by Alfred Huang. Published by Inner Traditions. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6777,7 +6777,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I Ching by Mary Clark. Published by Element. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I Ching by Mary Clark. Published by Element. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6798,7 +6798,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "elder-futhark-rune-chamber"
     ],
-    "summary": "The Norse Tradition by Pete Jennings. Published by Trafalgar Square. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The Norse Tradition by Pete Jennings. Published by Trafalgar Square. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6818,7 +6818,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I Ching = by Edward L. Shaughnessy. Published by Ballantine Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I Ching = by Edward L. Shaughnessy. Published by Ballantine Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6838,7 +6838,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I Ching Wisdom by Wu Wei. Published by Power Press. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I Ching Wisdom by Wu Wei. Published by Power Press. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6858,7 +6858,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I Ching Readings by Wu Wei & Wei Wu. Published by Power Press. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I Ching Readings by Wu Wei & Wei Wu. Published by Power Press. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6878,7 +6878,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The elements of the I ching by Stephen L. Karcher & Stephen Karcher. Published by Element. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "The elements of the I ching by Stephen L. Karcher & Stephen Karcher. Published by Element. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6898,7 +6898,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "I Ching Life by Wu Wei. Published by BookBaby. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "I Ching Life by Wu Wei. Published by BookBaby. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6918,7 +6918,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "A Tale of the I Ching by Wu Wei. Published by Power Press. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "A Tale of the I Ching by Wu Wei. Published by Power Press. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6938,7 +6938,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Tao Te Ching by Jerry O. Dalton. Published by Avon Books. Independently verified ISBN-10 edition for iching & runes readers.",
+    "summary": "Tao Te Ching by Jerry O. Dalton. Published by Avon Books. ISBN-10 edition listed for iching & runes readers.",
     "whyItFits": "Pairs with Master Longwei's Jade Pavilion and the Elder Futhark Rune Chamber for classical textual study.",
     "groundedNote": "Distinguishes historical translations and folklore from modern symbolic contemplation.",
     "artworkGlyph": "☰",
@@ -6960,7 +6960,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Mindful Meditation for Busy Lives by Chris Berlow. Published by Sterling Publishing Co., Inc.. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Mindful Meditation for Busy Lives by Chris Berlow. Published by Sterling Publishing Co., Inc.. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -6981,7 +6981,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Tarot Reflections Journal by Lorelai Hamilton. Published by Rainbow Quartz Publishing. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Tarot Reflections Journal by Lorelai Hamilton. Published by Rainbow Quartz Publishing. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7002,7 +7002,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Your Conflict Resolution Reflection Journal by Helen Leah Lightstone. Published by The Book Publishing Solutions. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Your Conflict Resolution Reflection Journal by Helen Leah Lightstone. Published by The Book Publishing Solutions. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7023,7 +7023,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Reflection Journal by A. Riesberg. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Reflection Journal by A. Riesberg. Published by Lulu Press, Inc.. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7044,7 +7044,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Seasonal Reflection Journal by Danielle Grandinetti. Published by Hearth Spot Press. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Seasonal Reflection Journal by Danielle Grandinetti. Published by Hearth Spot Press. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7065,7 +7065,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Mindset Fresh Kids Reflection Journal by Shareka Thomas. Published by Primedia eLaunch LLC. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Mindset Fresh Kids Reflection Journal by Shareka Thomas. Published by Primedia eLaunch LLC. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7086,7 +7086,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Daily Reflections Journal by Jim Rohn. Published by Brolga Publishing. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Daily Reflections Journal by Jim Rohn. Published by Brolga Publishing. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7107,7 +7107,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Reflection Journals by Mckenna by Mckenna Philpot-Bowden. Published by Independently Published. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Reflection Journals by Mckenna by Mckenna Philpot-Bowden. Published by Independently Published. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7128,7 +7128,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Church Sermon Notes and Reflections Journal by Hanna Rose. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Church Sermon Notes and Reflections Journal by Hanna Rose. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7149,7 +7149,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Reflective Journal by Organic Press. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Reflective Journal by Organic Press. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7170,7 +7170,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "My Physicology Self-Reflection Journal by MIchael Koth. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "My Physicology Self-Reflection Journal by MIchael Koth. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7191,7 +7191,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Agenda Del Diario para Estoicos - Green Edition- (Daily Stoic Journal Spanish Edition) by Ryan Holiday & Stephen Hanselman. Published by Editorial Reverté. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Agenda Del Diario para Estoicos - Green Edition- (Daily Stoic Journal Spanish Edition) by Ryan Holiday & Stephen Hanselman. Published by Editorial Reverté. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7212,7 +7212,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Qur'an and Me. Reflective Journal by Ummu Adnan. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Qur'an and Me. Reflective Journal by Ummu Adnan. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7233,7 +7233,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Journal by Jan Jan   Love. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Journal by Jan Jan   Love. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7254,7 +7254,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "The Reflective Journal by Barbara Bassot. Published by Red Globe Press. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "The Reflective Journal by Barbara Bassot. Published by Red Globe Press. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7275,7 +7275,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "morpheus-vey-dream-library",
       "pythius-numerology-chamber"
     ],
-    "summary": "Student Reflection Journal by Robert M. Sherfield. Published by Pearson Education, Limited. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Student Reflection Journal by Robert M. Sherfield. Published by Pearson Education, Limited. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7297,7 +7297,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen-mieli, aloittelijan mieli by Shunryū Suzuki. Published by Delfiini kirjat. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen-mieli, aloittelijan mieli by Shunryū Suzuki. Published by Delfiini kirjat. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -7318,7 +7318,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Wheel of the Year Companion by Anjou Kiernan. Published by Quarto Publishing Group USA. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Wheel of the Year Companion by Anjou Kiernan. Published by Quarto Publishing Group USA. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7339,7 +7339,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Guide to the Wheel of the Year by Cassie Uhl. Published by Quarto Publishing Group USA. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Guide to the Wheel of the Year by Cassie Uhl. Published by Quarto Publishing Group USA. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7360,7 +7360,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Year of the Witch by Temperance Alden. Published by Weiser Books. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Year of the Witch by Temperance Alden. Published by Weiser Books. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7381,7 +7381,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Dance of the moon by Dan Furst. Published by Llewellyn Publications. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Dance of the moon by Dan Furst. Published by Llewellyn Publications. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7402,7 +7402,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Wheel of the year by Pauline Campanelli & Dan Campanelli. Published by Llewellyn Publications. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Wheel of the year by Pauline Campanelli & Dan Campanelli. Published by Llewellyn Publications. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7423,7 +7423,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Crafting the Wheel of the Year by Claire Gelder & Deb Bowen. Published by Search Press, Limited. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Crafting the Wheel of the Year by Claire Gelder & Deb Bowen. Published by Search Press, Limited. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7444,7 +7444,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Pagan Portals - Rounding the Wheel of the Year by Lucya Starza. Published by Hunt Publishing Limited, John. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Pagan Portals - Rounding the Wheel of the Year by Lucya Starza. Published by Hunt Publishing Limited, John. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7465,7 +7465,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Wheel of the Year by Rebecca Beattie. Published by Elliott & Thompson, Limited. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Wheel of the Year by Rebecca Beattie. Published by Elliott & Thompson, Limited. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7486,7 +7486,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Witch's Apothecary : Seasons of the Witch by Lorriane Anderson. Published by Rockpool Publishing. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Witch's Apothecary : Seasons of the Witch by Lorriane Anderson. Published by Rockpool Publishing. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7507,7 +7507,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Wheel of the Year by Maureen Murrish. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Wheel of the Year by Maureen Murrish. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7528,7 +7528,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Wheel of the Year (Beginners Guide) by Teresa Moorey & Jane Brideson. Published by Hodder & Stoughton. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Wheel of the Year (Beginners Guide) by Teresa Moorey & Jane Brideson. Published by Hodder & Stoughton. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7549,7 +7549,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The shamanistic wheel of the year by Alawn Tickhill. Published by (Pagan Products). Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "The shamanistic wheel of the year by Alawn Tickhill. Published by (Pagan Products). ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -7571,7 +7571,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Mushrooms Journal by Peter Pauper Press. Published by Peter Pauper Press, Incorporated. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Mushrooms Journal by Peter Pauper Press. Published by Peter Pauper Press, Incorporated. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7591,7 +7591,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Child's Introduction to the Night Sky by Meredith Hamilton & Michael Driscoll. Published by Running Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Child's Introduction to the Night Sky by Meredith Hamilton & Michael Driscoll. Published by Running Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7611,7 +7611,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "100 things to see in the Southern Night Sky by Dean Regas. Published by Adams Media. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "100 things to see in the Southern Night Sky by Dean Regas. Published by Adams Media. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7631,7 +7631,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "100 Things to See in the Night Sky by Dean Regas. Published by Adams Media Corporation. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "100 Things to See in the Night Sky by Dean Regas. Published by Adams Media Corporation. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7651,7 +7651,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Ultimate Explorer Field Guide : Night Sky by Howard Schneider. Published by National Geographic Society. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Ultimate Explorer Field Guide : Night Sky by Howard Schneider. Published by National Geographic Society. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7671,7 +7671,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "New Zealand's Night Sky by Observatory Planetarium Stardome Staff. Published by Penguin Group New Zealand, Limited. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "New Zealand's Night Sky by Observatory Planetarium Stardome Staff. Published by Penguin Group New Zealand, Limited. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7693,7 +7693,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Hearts Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Hearts Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7715,7 +7715,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Fantasy Butterflies Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Fantasy Butterflies Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7737,7 +7737,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Fiesta Dots Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Fiesta Dots Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7759,7 +7759,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Purple Circles Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Purple Circles Journal (Locking Journals) by Peter Pauper Press.. Published by Peter Pauper Pr. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7781,7 +7781,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "ZIA SUN LEATHER JOURNAL by Peter Pauper Press.. Published by Peter Pauper Press, Inc.. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "ZIA SUN LEATHER JOURNAL by Peter Pauper Press.. Published by Peter Pauper Press, Inc.. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7803,7 +7803,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "MOD LOCKING JOURNAL (Locking Journal Series) by Peter Pauper. Published by Peter Pauper Press, Inc.. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "MOD LOCKING JOURNAL (Locking Journal Series) by Peter Pauper. Published by Peter Pauper Press, Inc.. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7825,7 +7825,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "SM JRNL by PETER PAUPER PRESS & INC.. Published by Peter Pauper Press, Inc.. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "SM JRNL by PETER PAUPER PRESS & INC.. Published by Peter Pauper Press, Inc.. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7845,7 +7845,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Secrets of the Night Sky by DK Publishing. Published by DK CHILDREN. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Secrets of the Night Sky by DK Publishing. Published by DK CHILDREN. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7867,7 +7867,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Thoughts Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Thoughts Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7889,7 +7889,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Believe in Yourself Journal by Peter Pauper Press.. Published by Peter Pauper Pr. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Believe in Yourself Journal by Peter Pauper Press.. Published by Peter Pauper Pr. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7909,7 +7909,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Atlas of the Night Sky (Smithsonian Institution) by Storm Dunlop. Published by HarperCollins Publishers. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Atlas of the Night Sky (Smithsonian Institution) by Storm Dunlop. Published by HarperCollins Publishers. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7931,7 +7931,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Cat Compact Journal (Compact Journals) by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Cat Compact Journal (Compact Journals) by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7953,7 +7953,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dreams Compact Journal (Compact Journals) by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Dreams Compact Journal (Compact Journals) by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7975,7 +7975,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Black Lab Compact Journal (Compact Journals) by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Black Lab Compact Journal (Compact Journals) by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -7997,7 +7997,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Leopard Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Leopard Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8019,7 +8019,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Mod Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Mod Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8041,7 +8041,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Plaid Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Plaid Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8063,7 +8063,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Funky Squares Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Funky Squares Pocket Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8085,7 +8085,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Footprints Compact Journal (An Inspire Book) by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Footprints Compact Journal (An Inspire Book) by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8107,7 +8107,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "23rd Psalm A Journal (An Inspire Book) by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "23rd Psalm A Journal (An Inspire Book) by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8129,7 +8129,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Asian Landscape Journal by Peter Pauper Press Editors. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Asian Landscape Journal by Peter Pauper Press Editors. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8151,7 +8151,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Bright Stripes Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Bright Stripes Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8173,7 +8173,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Monet Water Lilies Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Monet Water Lilies Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8195,7 +8195,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "The Insomniac's Journal by John Hartley & Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "The Insomniac's Journal by John Hartley & Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8217,7 +8217,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Cat Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Cat Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8239,7 +8239,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "astaria-celestial-observatory",
       "morpheus-vey-dream-library"
     ],
-    "summary": "Dog Journal by Peter Pauper Press.. Published by Peter Pauper Press. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Dog Journal by Peter Pauper Press.. Published by Peter Pauper Press. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8259,7 +8259,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "The night sky by Harper Collins Publishers & Ian Ridpath. Published by HarperCollins Publishers. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "The night sky by Harper Collins Publishers & Ian Ridpath. Published by HarperCollins Publishers. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8279,7 +8279,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Constellation Finder by Dorcas S. Miller. Published by AdventureKEEN. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Constellation Finder by Dorcas S. Miller. Published by AdventureKEEN. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8299,7 +8299,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Guide to the Night Sky by Sara Webb & Aidan Meighan. Published by Smith Street Books. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Guide to the Night Sky by Sara Webb & Aidan Meighan. Published by Smith Street Books. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8319,7 +8319,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Night Sky With the Naked Eye by Bob King. Published by Page Street Publishing. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Night Sky With the Naked Eye by Bob King. Published by Page Street Publishing. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8339,7 +8339,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Heroes of the Night Sky by Tom Kindley. Published by Cicada Books. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Heroes of the Night Sky by Tom Kindley. Published by Cicada Books. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8359,7 +8359,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Night Sky by Nicholas Nigro. Published by Globe Pequot Press, The. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Night Sky by Nicholas Nigro. Published by Globe Pequot Press, The. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8379,7 +8379,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "The mythology of the night sky by David E. Falkner. Published by Springer. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "The mythology of the night sky by David E. Falkner. Published by Springer. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8399,7 +8399,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Night Sky by Jonathan Poppele. Published by Adventure Publications. Independently verified ISBN-10 edition for celestial & gifts readers.",
+    "summary": "Night Sky by Jonathan Poppele. Published by Adventure Publications. ISBN-10 edition listed for celestial & gifts readers.",
     "whyItFits": "Thoughtful keepsake, stargazing guide, or archival stationery for curious readers and night-sky observers.",
     "groundedNote": "Astronomical field guides and stationery curated for wonder and everyday craft.",
     "artworkGlyph": "✧",
@@ -8419,7 +8419,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Living Birth Chart by Joyce Susan Hopewell. Published by Hopewell Publications, LLC. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Living Birth Chart by Joyce Susan Hopewell. Published by Hopewell Publications, LLC. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8439,7 +8439,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Understanding Sun Sign Astrology by Donette S. Smock. Published by Mandala Press. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Understanding Sun Sign Astrology by Donette S. Smock. Published by Mandala Press. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8459,7 +8459,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Sun Sign Secrets by Bernard Fitzwalter. Published by Thorsons Publishers. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Sun Sign Secrets by Bernard Fitzwalter. Published by Thorsons Publishers. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8479,7 +8479,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "True History of Sun Sign Astrology by Kim Farnell. Published by Wessex Astrologer Limited, The. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "True History of Sun Sign Astrology by Kim Farnell. Published by Wessex Astrologer Limited, The. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8499,7 +8499,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "The Sun Sign Diet by Gayle Black. Published by Warner Books Inc (Mm). Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "The Sun Sign Diet by Gayle Black. Published by Warner Books Inc (Mm). ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8519,7 +8519,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Sun Sign Success by Joseph Polansky. Published by Quicksilver Productions. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Sun Sign Success by Joseph Polansky. Published by Quicksilver Productions. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8539,7 +8539,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Sun Sign, Moon Sign, 2nd Edition by Charles Harvey. Published by Element Books Ltd.. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Sun Sign, Moon Sign, 2nd Edition by Charles Harvey. Published by Element Books Ltd.. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8559,7 +8559,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Your sun sign as a spiritual guide by Goswami Kriyananda. Published by Crystal Clarity. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Your sun sign as a spiritual guide by Goswami Kriyananda. Published by Crystal Clarity. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8579,7 +8579,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "The complete sun sign guide by Bernard Fitzwalter. Published by Aquarian. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "The complete sun sign guide by Bernard Fitzwalter. Published by Aquarian. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8599,7 +8599,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Angels of the Zodiac by Patricia Papps. Published by Llewellyn Publications. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Angels of the Zodiac by Patricia Papps. Published by Llewellyn Publications. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8619,7 +8619,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Intuition and Your Sun Sign by Bernie Ashman. Published by Llewellyn Publications. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Intuition and Your Sun Sign by Bernie Ashman. Published by Llewellyn Publications. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8639,7 +8639,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "astaria-celestial-observatory"
     ],
-    "summary": "Sun sign, moon sign by Charles Harvey & Charles Harvey. Published by Aquarian Press. Independently verified ISBN-10 edition for astrology & zodiac readers.",
+    "summary": "Sun sign, moon sign by Charles Harvey & Charles Harvey. Published by Aquarian Press. ISBN-10 edition listed for astrology & zodiac readers.",
     "whyItFits": "Supports Astaria's Celestial Observatory with thoughtful natal-chart and cultural zodiac perspectives.",
     "groundedNote": "Astrology is presented as symbolic storytelling and self-reflection, distinct from astronomy.",
     "artworkGlyph": "☉",
@@ -8661,7 +8661,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Schlüssel zum Zen. Der Weg zu einem achtsamen Leben. by Thích Nhất Hạnh. Published by Herder, Freiburg. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Schlüssel zum Zen. Der Weg zu einem achtsamen Leben. by Thích Nhất Hạnh. Published by Herder, Freiburg. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8683,7 +8683,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen, the mystery and the poetry of the beyond by Bhagwan Rajneesh. Published by Rebel Pub. House GmbH. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen, the mystery and the poetry of the beyond by Bhagwan Rajneesh. Published by Rebel Pub. House GmbH. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8705,7 +8705,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen Philosophy : A Practical Guide to Happiness and Peace : Zen Mind by Nathan Bellow. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen Philosophy : A Practical Guide to Happiness and Peace : Zen Mind by Nathan Bellow. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8727,7 +8727,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Open Mind Zen by Al Rapaport. Published by 1st Books Library. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Open Mind Zen by Al Rapaport. Published by 1st Books Library. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8749,7 +8749,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen Cats by Gautama Buddha & Mango Media. Published by Mango Media. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen Cats by Gautama Buddha & Mango Media. Published by Mango Media. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8771,7 +8771,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen and the Mind by Hirai, Tomio. Published by Japan Publications. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen and the Mind by Hirai, Tomio. Published by Japan Publications. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8793,7 +8793,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "On Zen practice by Hakuyū Taizan Maezumi & Glassman, Bernard. Published by Wisdom Publications. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "On Zen practice by Hakuyū Taizan Maezumi & Glassman, Bernard. Published by Wisdom Publications. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8815,7 +8815,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen Mind-Body Mindfulness Meditation by Jessie Bowen. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen Mind-Body Mindfulness Meditation by Jessie Bowen. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8837,7 +8837,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "The everything Zen book by Jacky Sach & Jessica Faust. Published by Adams Media Corp.. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "The everything Zen book by Jacky Sach & Jessica Faust. Published by Adams Media Corp.. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8859,7 +8859,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen Meditation Magic by Jennifer Brooks. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen Meditation Magic by Jennifer Brooks. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8881,7 +8881,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen by Zeus Milton. Published by Independently Published. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen by Zeus Milton. Published by Independently Published. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8903,7 +8903,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Yoga, Zen and Inner Peace by Zen Time. Published by Independently Published. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Yoga, Zen and Inner Peace by Zen Time. Published by Independently Published. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8925,7 +8925,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen Coffee by Gloria Chadwick. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen Coffee by Gloria Chadwick. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8947,7 +8947,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Mindful and Meditative Coloring by Geetanjali Behera. Published by Page Street Publishing. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Mindful and Meditative Coloring by Geetanjali Behera. Published by Page Street Publishing. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8969,7 +8969,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Introduction to Zen Meditation by Omori Sogen & Meido Moore. Published by Tuttle Publishing. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Introduction to Zen Meditation by Omori Sogen & Meido Moore. Published by Tuttle Publishing. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -8991,7 +8991,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen Mind-Body Meditation for Martial Arts by Jessie Bowen. Published by Independently Published. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen Mind-Body Meditation for Martial Arts by Jessie Bowen. Published by Independently Published. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9013,7 +9013,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
       "pythius-numerology-chamber",
       "master-longwei-jade-pavilion"
     ],
-    "summary": "Zen of Consciousness by James Bonnar. Published by Independently Published. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Zen of Consciousness by James Bonnar. Published by Independently Published. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9033,7 +9033,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Reflection Journal by Mara Fernandes. Published by Lulu Press, Inc.. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Reflection Journal by Mara Fernandes. Published by Lulu Press, Inc.. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9053,7 +9053,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "2 Minute Morning Journal by Elevate Imprint. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "2 Minute Morning Journal by Elevate Imprint. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9073,7 +9073,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Journal by Niackbrin Niackbrin Designs. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Journal by Niackbrin Niackbrin Designs. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9093,7 +9093,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Journal by Timothy Cramer. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Journal by Timothy Cramer. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9113,7 +9113,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Daily Gratitude Journal by Autumn Creek Press. Published by Autumn Creek Press. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Daily Gratitude Journal by Autumn Creek Press. Published by Autumn Creek Press. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9133,7 +9133,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Journal by Rachel Mc Rachel Mc Wilson. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Journal by Rachel Mc Rachel Mc Wilson. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9153,7 +9153,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Journal by Niackbrin Niackbrin Designs. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Journal by Niackbrin Niackbrin Designs. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9173,7 +9173,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "12 Month Gratitude Journal by Melissa Desveaux. Published by Desveaux, Melissa. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "12 Month Gratitude Journal by Melissa Desveaux. Published by Desveaux, Melissa. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9193,7 +9193,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Daily Gratitude Journal by Dumkist. Published by Independently Published. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Daily Gratitude Journal by Dumkist. Published by Independently Published. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9213,7 +9213,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "5-Minute Gratitude Journal by Revive Stationery. Published by Revive Stationery. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "5-Minute Gratitude Journal by Revive Stationery. Published by Revive Stationery. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9233,7 +9233,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Daily Journal by Hang Gratnote. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Daily Journal by Hang Gratnote. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9253,7 +9253,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Daily Gratitude Journal by Hang Gratnote. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Daily Gratitude Journal by Hang Gratnote. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9273,7 +9273,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "pythius-numerology-chamber"
     ],
-    "summary": "Gratitude Journal by Nina Jensen. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for meditation & reflection readers.",
+    "summary": "Gratitude Journal by Nina Jensen. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for meditation & reflection readers.",
     "whyItFits": "Supports unhurried, grounded attention before or after exploring Oracle Mirror's interactive realms.",
     "groundedNote": "Practical mindfulness and journaling resource for personal reflection.",
     "artworkGlyph": "◎",
@@ -9293,7 +9293,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The herbal apothecary by J. J. Pursell. Published by Timber Press. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "The herbal apothecary by J. J. Pursell. Published by Timber Press. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9313,7 +9313,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Christine Iverson. Published by Summersdale Publishers. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Christine Iverson. Published by Summersdale Publishers. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9333,7 +9333,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by J. J. Pursell. Published by Timber Press, Incorporated. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by J. J. Pursell. Published by Timber Press, Incorporated. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9353,7 +9353,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Native American Herbal Apothecary by Tamaya Kawisenhawe. Published by Charlie Creative Lab. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Native American Herbal Apothecary by Tamaya Kawisenhawe. Published by Charlie Creative Lab. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9373,7 +9373,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The Witch's Herbal Apothecary by Sally Manders & Earl King. Published by Peacock Publishing. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "The Witch's Herbal Apothecary by Sally Manders & Earl King. Published by Peacock Publishing. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9393,7 +9393,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Witch's Herbal Apothecary by Marysia Miernowska. Published by Quarto Publishing Group USA. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Witch's Herbal Apothecary by Marysia Miernowska. Published by Quarto Publishing Group USA. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9413,7 +9413,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Master Recipes from the Herbal Apothecary by J. J. Pursell. Published by Timber Press, Incorporated. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Master Recipes from the Herbal Apothecary by J. J. Pursell. Published by Timber Press, Incorporated. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9433,7 +9433,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Backyard Herbal Apothecary by Devon Young. Published by Page Street Publishing Company. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Backyard Herbal Apothecary by Devon Young. Published by Page Street Publishing Company. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9453,7 +9453,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Rose Haynes. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Rose Haynes. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9473,7 +9473,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Db Publishing. Published by Independently Published. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Db Publishing. Published by Independently Published. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9493,7 +9493,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Aurora Harmon. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Aurora Harmon. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9513,7 +9513,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Prepper's Herbal Apothecary by Julie Kinney. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Prepper's Herbal Apothecary by Julie Kinney. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9533,7 +9533,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Catherine Bruwer. Published by Indy Pub. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Catherine Bruwer. Published by Indy Pub. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9553,7 +9553,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Cynthia Schneider. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Cynthia Schneider. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9573,7 +9573,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Handmade Apothecary by Vicky Chown. Published by Octopus Publishing Group. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Handmade Apothecary by Vicky Chown. Published by Octopus Publishing Group. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9593,7 +9593,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Jon Keyes. Published by Llewellyn Publications. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Jon Keyes. Published by Llewellyn Publications. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9613,7 +9613,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Asher Silva. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Asher Silva. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9633,7 +9633,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Rediscovering Nature's Home Apothecary Collection : by Sarah E. Moore. Published by Great Liberty Publisher. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Rediscovering Nature's Home Apothecary Collection : by Sarah E. Moore. Published by Great Liberty Publisher. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9653,7 +9653,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Homegrown Herbal Apothecary by Devon Young. Published by Page Street Publishing Company. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Homegrown Herbal Apothecary by Devon Young. Published by Page Street Publishing Company. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9673,7 +9673,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Herbal Apothecary by Landen Moss. Published by CreateSpace Independent Publishing Platform. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Herbal Apothecary by Landen Moss. Published by CreateSpace Independent Publishing Platform. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9693,7 +9693,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Korean Herbal Apothecary by Grace Yoon. Published by Quarto Publishing Group USA. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "Korean Herbal Apothecary by Grace Yoon. Published by Quarto Publishing Group USA. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9713,7 +9713,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "The wild & weedy apothecary by Doreen Shababy. Published by Llewellyn Publications. Independently verified ISBN-10 edition for ritual & atmosphere readers.",
+    "summary": "The wild & weedy apothecary by Doreen Shababy. Published by Llewellyn Publications. ISBN-10 edition listed for ritual & atmosphere readers.",
     "whyItFits": "Enhances quiet evening reading corners with seasonal lore, botanical history, and calm atmosphere.",
     "groundedNote": "Presented as cultural, seasonal, and lifestyle reading—not medical or therapeutic advice.",
     "artworkGlyph": "🕯",
@@ -9733,7 +9733,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Gemstone & mineral data book by John Sinkankas. Published by Winchester Press. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Gemstone & mineral data book by John Sinkankas. Published by Winchester Press. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",
@@ -9753,7 +9753,7 @@ export const EXPANDED_SHOP_PRODUCTS: readonly ShopProduct[] = [
     "realms": [
       "madame-fortuna-crystal-ball"
     ],
-    "summary": "Quartz by Jens Götze & Robert Möckel. Published by Springer Berlin / Heidelberg. Independently verified ISBN-10 edition for crystals & symbolism readers.",
+    "summary": "Quartz by Jens Götze & Robert Möckel. Published by Springer Berlin / Heidelberg. ISBN-10 edition listed for crystals & symbolism readers.",
     "whyItFits": "Pairs naturally with Madame Fortuna's cabinet and Pythius's numerology chamber for symbolic reference.",
     "groundedNote": "Offered as cultural, mineralogical, or symbolic literature without medical or supernatural claims.",
     "artworkGlyph": "◇",

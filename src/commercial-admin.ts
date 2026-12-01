@@ -166,8 +166,8 @@ export function buildCatalogCsv(): string {
       p.department,
       p.format,
       p.experienceLevel,
-      buildAmazonProductUrl(p.asin),
-      DEFAULT_AFFILIATE_TAG,
+      p.asin ? buildAmazonProductUrl(p.asin) : "",
+      p.asin ? DEFAULT_AFFILIATE_TAG : "",
     ]),
   );
 }

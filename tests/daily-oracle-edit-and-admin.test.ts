@@ -3,7 +3,6 @@ import assert from "node:assert/strict";
 import {
   DEFAULT_AFFILIATE_TAG,
   buildAmazonProductUrl,
-  createAffiliateConfig,
 } from "../src/affiliate.ts";
 import { runAffiliateIntegrityCheck } from "../src/affiliate-integrity.ts";
 import { type CatalogItemMetadata } from "../src/amazon-creators.ts";
@@ -42,25 +41,12 @@ function createMemoryKv(): KVNamespace {
   } as unknown as KVNamespace;
 }
 
-test("affiliate tag xelarindo-20 cannot be replaced by social channel overrides on www.amazon.com", () => {
-  const config = createAffiliateConfig({
-    defaultTag: "wrong-default-20",
-    channelTags: {
-      website: "wrong-web-20",
-      instagram: "wrong-ig-20",
-      facebook: "wrong-fb-20",
-      pinterest: "wrong-pin-20",
-      threads: "wrong-th-20",
-      tiktok: "wrong-tt-20",
-      youtube: "wrong-yt-20",
-    },
-  });
-  for (const channel of ["website", "instagram", "facebook", "pinterest", "threads", "tiktok", "youtube"] as const) {
-    assert.equal(
-      buildAmazonProductUrl("091386613X", { channel, config }),
-      `https://www.amazon.com/dp/091386613X?tag=${DEFAULT_AFFILIATE_TAG}`,
-    );
-  }
+test("the product builder takes only an ASIN, so channels cannot carry another tag", () => {
+  assert.equal(buildAmazonProductUrl.length, 1);
+  assert.equal(
+    buildAmazonProductUrl("091386613X"),
+    `https://www.amazon.com/dp/091386613X?tag=${DEFAULT_AFFILIATE_TAG}`,
+  );
 });
 
 test("Daily Oracle Edit 30-day rotation is balanced, deterministic, timezone-aware, and skips unavailable items", () => {
@@ -151,8 +137,10 @@ test("affiliate integrity check passes across all products, bounties, and rotati
   const report = await runAffiliateIntegrityCheck({ ORACLE_KV: kv });
   assert.equal(report.status, "pass", `Integrity issues: ${JSON.stringify(report.issues)}`);
   assert.equal(report.totalProducts, SHOP_PRODUCTS.length);
-  assert.equal(report.uniqueAsins, SHOP_PRODUCTS.length);
-  assert.equal(report.validProductUrls, SHOP_PRODUCTS.length);
+  const linkable = SHOP_PRODUCTS.filter((product) => product.asin !== "").length;
+  assert.equal(linkable, SHOP_PRODUCTS.length - 1);
+  assert.equal(report.uniqueAsins, linkable);
+  assert.equal(report.validProductUrls, linkable);
   assert.equal(report.issueCount, 0);
 });
 

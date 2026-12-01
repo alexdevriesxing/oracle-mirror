@@ -7,7 +7,8 @@
     "node": ">=22.6.0"
   },
   "scripts": {
-    "build": "node scripts/build.js",
+    "build": "node scripts/build.js && npm run check:affiliate",
+    "check:affiliate": "node scripts/affiliate/affiliate-guard.mjs --config scripts/affiliate/guard.config.json",
     "dev": "wrangler dev",
     "test": "node --test --experimental-strip-types \"tests/**/*.test.ts\"",
     "typecheck": "tsc --noEmit",

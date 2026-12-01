@@ -797,7 +797,8 @@ export const BASE_SHOP_PRODUCTS: readonly ShopProduct[] = [
   },
   {
     slug: "the-green-witch",
-    asin: "1507204719",
+    // Identifier quarantined (see scripts/affiliate/quarantine.json): no Amazon link.
+    asin: "",
     title: "The Green Witch",
     creator: "Arin Murphy-Hiscock",
     department: "ritual-atmosphere",
@@ -1666,9 +1667,9 @@ export const BOUNTY_OFFERS: readonly BountyOffer[] = [
   {
     slug: "amazon-prime",
     programName: "Amazon Prime",
-    kicker: "Shipping & Prime Reading · Bounties",
-    summary: "Fast delivery on physical tarot decks, hardcover books, and journals, alongside Prime Reading rotating e-book access.",
-    customerBenefit: "Convenient shipping on physical study editions and access to rotating Prime Reading selections.",
+    kicker: "Membership & Prime Reading · Bounties",
+    summary: "Amazon's paid membership programme, which includes Prime Reading rotating e-book access where offered.",
+    customerBenefit: "Access to rotating Prime Reading selections; other membership benefits vary by account and region.",
     eligibilityNote: "Prime trial eligibility, regional benefits, and renewal terms are determined solely by Amazon at checkout or signup.",
     amazonPath: "/amazonprime",
     ctaLabel: "Explore Amazon Prime Benefits",

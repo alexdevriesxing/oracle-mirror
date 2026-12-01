@@ -1,0 +1,12 @@
+{
+  "note": "Quarantined catalogue identifiers. This file is not part of the website.",
+  "products": [
+    {
+      "asin": "1507204719",
+      "slug": "the-green-witch",
+      "title": "The Green Witch",
+      "quarantinedOn": "2026-12-01",
+      "reason": "Fails the ISBN-10 checksum, so it cannot be a valid book ASIN. The editorial card stays published without an Amazon link until a confirmed identifier is supplied. No replacement was guessed."
+    }
+  ]
+}

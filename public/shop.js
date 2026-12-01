@@ -1,5 +1,6 @@
 const STATS_KEY = "oracle-shop-stats-v1";
 const CONSENT_KEY = "oracle-mirror-consent-v1";
+const AMAZON_PRODUCT_LINK = /^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\?tag=xelarindo-20$/;
 
 function analyticsAllowed() {
   try {
@@ -83,7 +84,7 @@ function initCatalogFilters() {
     }
 
     if (countEl) {
-      countEl.textContent = `Showing ${visible} verified ${visible === 1 ? "item" : "items"}`;
+      countEl.textContent = `Showing ${visible} ${visible === 1 ? "item" : "items"}`;
     }
   }
 
@@ -212,7 +213,9 @@ function initGiftFinder() {
           <p class="shop-card-creator">By ${escapeHtml(item.creator)}</p>
           <p class="shop-card-summary">${escapeHtml(item.summary)}</p>
           <div class="shop-card-actions">
-            <a class="shop-amazon-btn" href="${escapeHtml(item.amazonUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" data-affiliate-click data-shop-product="${escapeHtml(item.slug)}" data-shop-department="${escapeHtml(item.department)}" data-asin="${escapeHtml(item.asin)}" data-affiliate-tag="xelarindo-20">Check Current Price on Amazon &#8599;</a>
+            ${AMAZON_PRODUCT_LINK.test(item.amazonUrl || "")
+              ? `<a class="shop-amazon-btn" href="${escapeHtml(item.amazonUrl)}" target="_blank" rel="sponsored nofollow noopener" data-affiliate-click data-shop-product="${escapeHtml(item.slug)}" data-shop-department="${escapeHtml(item.department)}" data-asin="${escapeHtml(item.asin)}" data-affiliate-tag="xelarindo-20">Check Current Price on Amazon &#8599;</a>`
+              : `<span class="shop-unavailable-note">No Amazon link is published for this edition.</span>`}
             <a class="shop-detail-link" href="/shop/products/${escapeHtml(item.slug)}">Details</a>
           </div>
         </div>
@@ -286,7 +289,7 @@ function initTelemetryAndAnalytics() {
     const basePayload = {
       shop_product: target.getAttribute("data-shop-product") || "",
       shop_department: target.getAttribute("data-shop-department") || "",
-      affiliate_tag: target.getAttribute("data-affiliate-tag") || "xelarindo-20",
+      affiliate_tag: "xelarindo-20",
       affiliate_channel: "website",
     };
     emitShopEvent("affiliate_outbound_click", basePayload);

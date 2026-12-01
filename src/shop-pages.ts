@@ -97,6 +97,9 @@ function affiliateCta(
   if (!isProductAvailable(product, catalogMap)) {
     return `<span class="shop-unavailable-note">Currently unavailable on Amazon</span>`;
   }
+  if (!product.asin) {
+    return `<span class="shop-unavailable-note">No Amazon link is published for this edition.</span>`;
+  }
   const attrs = affiliateLinkAttributes(product.asin);
   return `<a class="shop-amazon-btn" href="${esc(attrs.href)}" target="${attrs.target}" rel="${attrs.rel}" data-affiliate-click data-shop-product="${esc(product.slug)}" data-shop-department="${esc(product.department)}" data-asin="${esc(product.asin)}" data-affiliate-tag="${DEFAULT_AFFILIATE_TAG}">${esc(label)} &#8599;</a>`;
 }
@@ -254,7 +257,7 @@ function renderShopHome(catalogMap: Map<string, CatalogItemMetadata> = new Map()
     <section class="shop-hero">
       <p class="shop-kicker">The Oracle Mirror Emporium</p>
       <h1>Tarot, Celestial Treasures &amp; Ritual Essentials</h1>
-      <p class="shop-hero-sub">An editorial collector's cabinet of ${SHOP_PRODUCTS.length} verified decks, classic translations, dream notebooks, and quiet study instruments—selected to accompany your reflections without ever gatekeeping free readings.</p>
+      <p class="shop-hero-sub">An editorial collector's cabinet of ${SHOP_PRODUCTS.length} decks, classic translations, dream notebooks, and quiet study instruments—selected to accompany your reflections without ever gatekeeping free readings.</p>
       <div class="shop-hero-actions">
         <a class="btn-gold" href="#emporium-catalog">Browse the Cabinet</a>
         <a class="btn-ghost" href="/shop/reading-library">Oracle Reading Library</a>
@@ -314,7 +317,7 @@ function renderShopHome(catalogMap: Map<string, CatalogItemMetadata> = new Map()
         <a class="shop-text-link" href="/shop/gift-finder">Open The Gift Edit &#8594;</a>
       </div>
       <div class="shop-grounded-box" style="margin-bottom: 1rem;">
-        <p>The cabinets above are Oracle Mirror Emporium's verified Amazon.com affiliate catalogue. For mainstream beauty, personal style, and home living inspiration, explore our independent sister publications:</p>
+        <p>The cabinets above are Oracle Mirror Emporium's Amazon.com affiliate catalogue. For mainstream beauty, personal style, and home living inspiration, explore our independent sister publications:</p>
       </div>
       <div class="shop-dept-grid">
         <a class="shop-dept-card" href="https://www.routineandglow.com/shop/fragrance/" target="_blank" rel="noopener noreferrer">
@@ -350,7 +353,7 @@ function renderShopHome(catalogMap: Map<string, CatalogItemMetadata> = new Map()
     <section class="shop-section" id="emporium-catalog" aria-labelledby="shop-catalog-heading">
       <div class="shop-section-head">
         <div>
-          <p class="shop-kicker">Verified Amazon.com Editions</p>
+          <p class="shop-kicker">Amazon.com Editions</p>
           <h2 id="shop-catalog-heading">Complete Collector's Catalog (${visibleCatalog.length})</h2>
         </div>
       </div>
@@ -376,7 +379,7 @@ function renderShopHome(catalogMap: Map<string, CatalogItemMetadata> = new Map()
           </select>
         </label>
       </div>
-      <p class="shop-results-count" id="shop-results-count" aria-live="polite">Showing ${visibleCatalog.length} verified items</p>
+      <p class="shop-results-count" id="shop-results-count" aria-live="polite">Showing ${visibleCatalog.length} items</p>
       <div class="shop-grid" id="shop-catalog-grid">
         ${visibleCatalog.map((p) => productCard(p, catalogMap)).join("")}
       </div>
@@ -468,7 +471,7 @@ function renderDepartmentPage(
         </select>
       </label>
     </div>
-    <p class="shop-results-count" id="shop-results-count" aria-live="polite">Showing ${items.length} verified items</p>
+    <p class="shop-results-count" id="shop-results-count" aria-live="polite">Showing ${items.length} items</p>
     <div class="shop-grid" id="shop-catalog-grid">${items.map((p) => productCard(p, catalogMap)).join("")}</div>
   `;
 
@@ -539,7 +542,7 @@ function renderProductPage(
           <p class="shop-product-creator">By ${esc(product.creator)}</p>
           <p class="shop-product-summary">${esc(product.summary)}</p>
           <dl class="shop-product-specs">
-            <div><dt>Verified ASIN</dt><dd><code>${esc(product.asin)}</code></dd></div>
+            ${product.asin ? `<div><dt>ASIN</dt><dd><code>${esc(product.asin)}</code></dd></div>` : ""}
             <div><dt>Format</dt><dd>${esc(product.format)}</dd></div>
             <div><dt>Level</dt><dd>${esc(product.experienceLevel)}</dd></div>
           </dl>
@@ -547,7 +550,7 @@ function renderProductPage(
             ${affiliateCta(product, "Check Current Price on Amazon", catalogMap)}
             <a class="btn-ghost" href="/shop/departments/${esc(dept.slug)}">Back to ${esc(dept.name)}</a>
           </div>
-          <p class="shop-inline-disclosure">${esc(AMAZON_ASSOCIATES_DISCLOSURE)} Pricing and stock are verified live on Amazon.com.</p>
+          <p class="shop-inline-disclosure">${esc(AMAZON_ASSOCIATES_DISCLOSURE)} Check current price and availability on Amazon.com.</p>
         </div>
       </div>
 
@@ -579,7 +582,7 @@ function renderProductPage(
       author: { "@type": "Person", name: product.creator },
       description: product.summary,
       url: `${HOST}${path}`,
-      identifier: product.asin,
+      ...(product.asin ? { identifier: product.asin } : {}),
     }
     : {
       "@context": "https://schema.org",
@@ -587,7 +590,7 @@ function renderProductPage(
       name: product.title,
       brand: { "@type": "Brand", name: product.creator },
       description: product.summary,
-      sku: product.asin,
+      ...(product.asin ? { sku: product.asin } : {}),
       url: `${HOST}${path}`,
     };
 
@@ -715,7 +718,7 @@ function renderGiftFinderPage(catalogMap: Map<string, CatalogItemMetadata> = new
       experienceLevel: p.experienceLevel,
       giftPersonas: p.giftPersonas,
       summary: p.summary,
-      amazonUrl: affiliateLinkAttributes(p.asin).href,
+      amazonUrl: p.asin ? affiliateLinkAttributes(p.asin).href : null,
       imageUrl: catalogMap.get(p.asin)?.primaryImage?.url || null,
     })),
   );
@@ -924,7 +927,7 @@ function renderGuidePage(
     </article>
     ${disclosureBanner()}
     <section class="shop-section" aria-labelledby="guide-recs-heading">
-      <h2 id="guide-recs-heading">Verified Editions Mentioned in This Guide</h2>
+      <h2 id="guide-recs-heading">Editions Mentioned in This Guide</h2>
       <div class="shop-grid">${recs.map((p) => productCard(p, catalogMap)).join("")}</div>
     </section>
   `;
@@ -1066,7 +1069,7 @@ function renderReadingLibraryPage(
   const books = getReadingLibraryProducts().filter((p) => isProductAvailable(p, catalogMap));
   const path = "/shop/reading-library";
   const title = "Oracle Reading Library — Tarot, Astrology, Dream & Mythology Books | Oracle Mirror";
-  const description = `Curated library of ${books.length} verified books, study manuals, classical translations, and reflective journals, paired with Audible and Kindle Unlimited options.`;
+  const description = `Curated library of ${books.length} books, study manuals, classical translations, and reflective journals, paired with Audible and Kindle Unlimited options.`;
 
   const body = `
     <nav class="shop-crumb" aria-label="Breadcrumb"><a href="/">Oracle Mirror</a><span>&#8250;</span><a href="/shop">Emporium</a><span>&#8250;</span><span>Oracle Reading Library</span></nav>
@@ -1079,7 +1082,7 @@ function renderReadingLibraryPage(
     <section class="shop-section" aria-labelledby="library-books-heading">
       <div class="shop-section-head">
         <div>
-          <p class="shop-kicker">Verified Print &amp; Journal Editions</p>
+          <p class="shop-kicker">Print &amp; Journal Editions</p>
           <h2 id="library-books-heading">Library Catalog (${books.length} Titles)</h2>
         </div>
         <a class="shop-text-link" href="/shop/guides">Read Editorial Guides &#8594;</a>
@@ -1147,8 +1150,8 @@ function renderAnalyticsReportPage(health?: CatalogHealthSummary): Response {
       <p class="shop-hero-sub">Displays coarse, non-personal shop metrics recorded in this browser session alongside Cloudflare Analytics Engine event schemas. Outbound Amazon clicks are measured on Oracle Mirror; confirmed orders and commissions must be checked inside Amazon Associates Central.</p>
     </section>
     <section class="shop-analytics-grid" id="shop-analytics-root">
-      <div class="shop-stat-card"><h3>Default Tracking Tag</h3><p><code>${DEFAULT_AFFILIATE_TAG}</code></p><small>Website channel default (configurable)</small></div>
-      <div class="shop-stat-card"><h3>Catalog Size</h3><p>${SHOP_PRODUCTS.length}</p><small>Verified ASINs across ${SHOP_DEPARTMENTS.length} departments</small></div>
+      <div class="shop-stat-card"><h3>Default Tracking Tag</h3><p><code>${DEFAULT_AFFILIATE_TAG}</code></p><small>Fixed for every Amazon link</small></div>
+      <div class="shop-stat-card"><h3>Catalog Size</h3><p>${SHOP_PRODUCTS.length}</p><small>Catalogue entries across ${SHOP_DEPARTMENTS.length} departments</small></div>
       <div class="shop-stat-card"><h3>Session Shop Views</h3><p id="stat-shop-views">0</p><small>Recorded locally when analytics consent is granted</small></div>
       <div class="shop-stat-card"><h3>Session Outbound Clicks</h3><p id="stat-outbound-clicks">0</p><small>Clicks on Amazon.com links (not confirmed sales)</small></div>
     </section>
@@ -1359,7 +1362,7 @@ export function augmentSitemapWithShop(xml: string): string {
 
 export function augmentLlmsWithShop(text: string): string {
   if (text.includes(`${HOST}/shop`)) return text;
-  return `${text.trimEnd()}\n\n## The Oracle Mirror Emporium\n- Curated shop: ${HOST}/shop — Tarot, Celestial Treasures & Ritual Essentials (${SHOP_PRODUCTS.length} verified editions).\n- The Daily Oracle Edit: ${HOST}/api/daily-oracle-edit — balanced 30-day daily spotlight rotating at midnight Europe/Amsterdam.\n- Oracle Reading Library: ${HOST}/shop/reading-library — curated tarot, astrology, dream, I Ching, rune, and numerology books.\n- Tarot Deck of the Week: ${HOST}/shop/tarot-deck-of-the-week — weekly tarot deck spotlight.\n- Shop Your Realm: ${HOST}/shop/realms — curated collections paired with Oracle Mirror realms.\n- Gift Discovery: ${HOST}/shop/gift-finder — voluntary, privacy-safe mystical gift matcher.\n- Buying Guides: ${HOST}/shop/guides — ${BUYING_GUIDES.length} grounded editorial guides.\n- Disclosure: ${AMAZON_ASSOCIATES_DISCLOSURE}\n`;
+  return `${text.trimEnd()}\n\n## The Oracle Mirror Emporium\n- Curated shop: ${HOST}/shop — Tarot, Celestial Treasures & Ritual Essentials (${SHOP_PRODUCTS.length} editions).\n- The Daily Oracle Edit: ${HOST}/api/daily-oracle-edit — balanced 30-day daily spotlight rotating at midnight Europe/Amsterdam.\n- Oracle Reading Library: ${HOST}/shop/reading-library — curated tarot, astrology, dream, I Ching, rune, and numerology books.\n- Tarot Deck of the Week: ${HOST}/shop/tarot-deck-of-the-week — weekly tarot deck spotlight.\n- Shop Your Realm: ${HOST}/shop/realms — curated collections paired with Oracle Mirror realms.\n- Gift Discovery: ${HOST}/shop/gift-finder — voluntary, privacy-safe mystical gift matcher.\n- Buying Guides: ${HOST}/shop/guides — ${BUYING_GUIDES.length} grounded editorial guides.\n- Disclosure: ${AMAZON_ASSOCIATES_DISCLOSURE}\n`;
 }
 
 export function injectShopDiscovery(

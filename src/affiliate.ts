@@ -1,24 +1,11 @@
-export type AffiliateChannel =
-  | "website"
-  | "instagram"
-  | "facebook"
-  | "pinterest"
-  | "threads"
-  | "tiktok"
-  | "youtube";
-
-export interface AffiliateConfig {
-  defaultTag: string;
-  marketplaceHost: string;
-  disclosureText: string;
-  channelTags: Partial<Record<AffiliateChannel, string>>;
-}
-
 export const DEFAULT_AFFILIATE_TAG = "xelarindo-20";
 export const AMAZON_ASSOCIATES_DISCLOSURE =
   "As an Amazon Associate I earn from qualifying purchases.";
+export const AFFILIATE_LINK_REL = "sponsored nofollow noopener";
 
-const ASIN_PATTERN = /^[A-Z0-9]{10}$/;
+// amazon.com is the only shopper destination. The origin and tag are fixed: no
+// environment value, argument or catalogue field can replace them.
+const AMAZON_ORIGIN = "https://www.amazon.com";
 const APPROVED_AMAZON_HOSTS = new Set(["www.amazon.com"]);
 const SEARCH_PARAM_KEYS = new Set(["k", "field-keywords", "url", "rh", "keywords", "ref_"]);
 const APPROVED_BOUNTY_PATHS = new Set([
@@ -29,53 +16,16 @@ const APPROVED_BOUNTY_PATHS = new Set([
   "/amazonprime",
 ]);
 
-function normalizeMarketplaceHost(rawHost?: string): string {
-  const candidate = rawHost?.trim() || "https://www.amazon.com";
-  let parsed: URL;
-  try {
-    parsed = new URL(candidate);
-  } catch {
-    throw new Error(`Invalid Amazon marketplace host: "${candidate}"`);
-  }
-  if (parsed.protocol !== "https:" || !APPROVED_AMAZON_HOSTS.has(parsed.hostname.toLowerCase())) {
-    throw new Error(`Unsupported Amazon marketplace host: "${candidate}"`);
-  }
-  return `https://${parsed.hostname.toLowerCase()}`;
-}
-
-export function createAffiliateConfig(
-  overrides: Partial<AffiliateConfig> = {},
-): AffiliateConfig {
-  const marketplaceHost = normalizeMarketplaceHost(overrides.marketplaceHost);
-  const requestedDefault = overrides.defaultTag?.trim();
-  // Enforce xelarindo-20 on www.amazon.com so env/overrides cannot silently hijack the primary tag.
-  const defaultTag =
-    marketplaceHost === "https://www.amazon.com"
-      ? DEFAULT_AFFILIATE_TAG
-      : requestedDefault || DEFAULT_AFFILIATE_TAG;
-  return {
-    defaultTag,
-    marketplaceHost,
-    disclosureText: overrides.disclosureText?.trim() || AMAZON_ASSOCIATES_DISCLOSURE,
-    channelTags: overrides.channelTags || {},
-  };
-}
-
+/** Non-book ASINs start with B0; numeric book ASINs must pass the ISBN-10 checksum. */
 export function isValidAsin(asin: string): boolean {
-  return ASIN_PATTERN.test(asin.trim().toUpperCase());
-}
-
-export function resolveAffiliateTag(
-  channel: AffiliateChannel = "website",
-  config: AffiliateConfig = createAffiliateConfig(),
-): string {
-  // Enforce xelarindo-20 on www.amazon.com across both website and permitted social channels
-  // so channel-specific settings can never accidentally replace the required primary tag.
-  if (config.marketplaceHost === "https://www.amazon.com") {
-    return DEFAULT_AFFILIATE_TAG;
-  }
-  const channelTag = config.channelTags[channel]?.trim();
-  return channelTag || config.defaultTag;
+  const value = asin.trim().toUpperCase();
+  if (/^B0[A-Z0-9]{8}$/.test(value)) return true;
+  if (!/^\d{9}[\dX]$/.test(value)) return false;
+  const sum = [...value].reduce(
+    (total, char, index) => total + (char === "X" ? 10 : Number(char)) * (10 - index),
+    0,
+  );
+  return sum % 11 === 0;
 }
 
 export function validateAmazonProductUrl(
@@ -135,73 +85,33 @@ export function validateAmazonBountyUrl(
   return { valid: true, path: parsed.pathname, tag: tags[0] };
 }
 
-export function buildAmazonProductUrl(
-  asin: string,
-  options: {
-    channel?: AffiliateChannel;
-    config?: AffiliateConfig;
-    variantAsin?: string;
-  } = {},
-): string {
-  const targetAsin = (options.variantAsin || asin).trim().toUpperCase();
+export function buildAmazonProductUrl(asin: string): string {
+  const targetAsin = asin.trim().toUpperCase();
   if (!isValidAsin(targetAsin)) {
     throw new Error(`Invalid Amazon ASIN: "${targetAsin}"`);
   }
-  const config = options.config || createAffiliateConfig();
-  const tag = resolveAffiliateTag(options.channel || "website", config);
-  const url = new URL(`/dp/${targetAsin}`, config.marketplaceHost);
-  url.searchParams.set("tag", tag);
-  return url.toString();
+  return `${AMAZON_ORIGIN}/dp/${targetAsin}?tag=${DEFAULT_AFFILIATE_TAG}`;
 }
 
-export function affiliateLinkAttributes(
-  asin: string,
-  options: {
-    channel?: AffiliateChannel;
-    config?: AffiliateConfig;
-    variantAsin?: string;
-  } = {},
-): {
+export function affiliateLinkAttributes(asin: string): {
   href: string;
   target: "_blank";
-  rel: "nofollow sponsored noopener noreferrer";
+  rel: typeof AFFILIATE_LINK_REL;
 } {
-  return {
-    href: buildAmazonProductUrl(asin, options),
-    target: "_blank",
-    rel: "nofollow sponsored noopener noreferrer",
-  };
+  return { href: buildAmazonProductUrl(asin), target: "_blank", rel: AFFILIATE_LINK_REL };
 }
 
-export function buildAmazonBountyUrl(
-  path: string,
-  options: {
-    channel?: AffiliateChannel;
-    config?: AffiliateConfig;
-  } = {},
-): string {
-  const cleanPath = path.startsWith("/") ? path : `/${path}`;
-  const config = options.config || createAffiliateConfig();
-  const tag = resolveAffiliateTag(options.channel || "website", config);
-  const url = new URL(cleanPath, config.marketplaceHost);
-  url.searchParams.set("tag", tag);
-  return url.toString();
+export function buildAmazonBountyUrl(path: string): string {
+  if (!APPROVED_BOUNTY_PATHS.has(path)) {
+    throw new Error(`Unapproved Amazon programme path: "${path}"`);
+  }
+  return `${AMAZON_ORIGIN}${path}?tag=${DEFAULT_AFFILIATE_TAG}`;
 }
 
-export function bountyLinkAttributes(
-  path: string,
-  options: {
-    channel?: AffiliateChannel;
-    config?: AffiliateConfig;
-  } = {},
-): {
+export function bountyLinkAttributes(path: string): {
   href: string;
   target: "_blank";
-  rel: "nofollow sponsored noopener noreferrer";
+  rel: typeof AFFILIATE_LINK_REL;
 } {
-  return {
-    href: buildAmazonBountyUrl(path, options),
-    target: "_blank",
-    rel: "nofollow sponsored noopener noreferrer",
-  };
+  return { href: buildAmazonBountyUrl(path), target: "_blank", rel: AFFILIATE_LINK_REL };
 }

@@ -50,6 +50,9 @@ export async function runAffiliateIntegrityCheck(
     }
     slugs.add(product.slug);
 
+    // An empty identifier marks a quarantined edition: editorial card only, no link.
+    if (product.asin === "") continue;
+
     if (!isValidAsin(product.asin)) {
       issues.push({ scope: "product", id: product.slug, reason: `invalid_asin:${product.asin}` });
     } else if (asins.has(product.asin)) {

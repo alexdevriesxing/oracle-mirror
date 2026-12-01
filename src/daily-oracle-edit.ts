@@ -1,6 +1,7 @@
 import {
   AMAZON_ASSOCIATES_DISCLOSURE,
   DEFAULT_AFFILIATE_TAG,
+  isValidAsin,
   affiliateLinkAttributes,
 } from "./affiliate.ts";
 import {
@@ -361,6 +362,7 @@ function isProductAvailable(
   asin: string,
   catalogMap?: Map<string, CatalogItemMetadata>,
 ): boolean {
+  if (!isValidAsin(asin)) return false;
   if (!catalogMap) return true;
   const meta = catalogMap.get(asin);
   if (!meta) return true;
@@ -568,7 +570,7 @@ export function renderDailyOracleEditCard(selection: DailyOracleEditSelection): 
         <p class="daily-oracle-edit-context">${esc(selection.editorialContext)}</p>
         <p class="daily-oracle-edit-grounded">${esc(p.groundedNote)}</p>
         <div class="daily-oracle-edit-actions">
-          <a class="shop-amazon-btn" href="${esc(selection.amazonUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" data-affiliate-click data-daily-oracle-click="true" data-daily-edit-id="${esc(selection.dateKey)}:${esc(p.slug)}" data-shop-product="${esc(p.slug)}" data-shop-department="${esc(p.department)}" data-asin="${esc(p.asin)}" data-affiliate-tag="${DEFAULT_AFFILIATE_TAG}">Check Current Price on Amazon &#8599;</a>
+          <a class="shop-amazon-btn" href="${esc(selection.amazonUrl)}" target="_blank" rel="sponsored nofollow noopener" data-affiliate-click data-daily-oracle-click="true" data-daily-edit-id="${esc(selection.dateKey)}:${esc(p.slug)}" data-shop-product="${esc(p.slug)}" data-shop-department="${esc(p.department)}" data-asin="${esc(p.asin)}" data-affiliate-tag="${DEFAULT_AFFILIATE_TAG}">Check Current Price on Amazon &#8599;</a>
           <a class="btn-ghost" href="/shop/products/${esc(p.slug)}">Editorial Notes</a>
         </div>
         <p class="daily-oracle-edit-disclosure">${esc(selection.disclosure)} Rotates daily at midnight ${esc(selection.timezone)}.</p>

@@ -7,7 +7,6 @@ import {
   affiliateLinkAttributes,
   bountyLinkAttributes,
   buildAmazonProductUrl,
-  createAffiliateConfig,
   isValidAsin,
   validateAmazonBountyUrl,
   validateAmazonProductUrl,
@@ -41,21 +40,13 @@ test("affiliate link utility validates ASINs, applies tracking tag, and sets spo
   const url = buildAmazonProductUrl("091386613X");
   assert.equal(url, "https://www.amazon.com/dp/091386613X?tag=xelarindo-20");
 
-  const customConfig = createAffiliateConfig({
-    channelTags: { instagram: "xelarindo-ig-20" },
-  });
-  assert.equal(
-    buildAmazonProductUrl("091386613X", { channel: "instagram", config: customConfig }),
-    "https://www.amazon.com/dp/091386613X?tag=xelarindo-20",
-  );
-
   const attrs = affiliateLinkAttributes("B09N21ZD7B");
   assert.equal(attrs.target, "_blank");
-  assert.equal(attrs.rel, "nofollow sponsored noopener noreferrer");
+  assert.equal(attrs.rel, "sponsored nofollow noopener");
   assert.match(attrs.href, /^https:\/\/www\.amazon\.com\/dp\/B09N21ZD7B\?tag=xelarindo-20$/);
 });
 
-test("Emporium catalog has 8 departments, 500+ verified products, unique slugs/ASINs, and compliant Amazon URLs", () => {
+test("Emporium catalog has 8 departments, 500+ verified products, unique slugs/ASINs, compliant Amazon URLs, and one quarantined edition", () => {
   assert.equal(SHOP_DEPARTMENTS.length, 8);
   assert.ok(SHOP_PRODUCTS.length >= 500, `Expected >= 500 products, got ${SHOP_PRODUCTS.length}`);
 
@@ -65,6 +56,10 @@ test("Emporium catalog has 8 departments, 500+ verified products, unique slugs/A
   for (const product of SHOP_PRODUCTS) {
     assert.ok(!slugs.has(product.slug), `Duplicate slug: ${product.slug}`);
     slugs.add(product.slug);
+    if (product.asin === "") {
+      assert.equal(product.slug, "the-green-witch");
+      continue;
+    }
     assert.ok(isValidAsin(product.asin), `Invalid ASIN for ${product.slug}: ${product.asin}`);
     assert.ok(!asins.has(product.asin), `Duplicate ASIN for ${product.slug}: ${product.asin}`);
     asins.add(product.asin);
@@ -74,13 +69,6 @@ test("Emporium catalog has 8 departments, 500+ verified products, unique slugs/A
     const check = validateAmazonProductUrl(url, DEFAULT_AFFILIATE_TAG);
     assert.equal(check.valid, true, `URL validation failed for ${product.slug} (${url}): ${check.reason}`);
   }
-
-  // Enforce xelarindo-20 on www.amazon.com even if an override tries to set a different defaultTag
-  const hijackedConfig = createAffiliateConfig({ defaultTag: "wrong-tag-20" });
-  assert.equal(
-    buildAmazonProductUrl("091386613X", { config: hijackedConfig }),
-    "https://www.amazon.com/dp/091386613X?tag=xelarindo-20",
-  );
 
   // Reject search links, wrong tags, multi-tags, and unsupported domains
   assert.equal(validateAmazonProductUrl("https://www.amazon.com/s?k=tarot&tag=xelarindo-20").valid, false);
@@ -125,7 +113,7 @@ test("SSR shop routes return valid HTML with disclosure, Check Current Price on 
   assert.match(homeHtml, /Tarot, Celestial Treasures &amp; Ritual Essentials/);
   assert.match(homeHtml, new RegExp(AMAZON_ASSOCIATES_DISCLOSURE.replace(".", "\\.")));
   assert.match(homeHtml, /Check Current Price on Amazon/);
-  assert.match(homeHtml, /rel="nofollow sponsored noopener noreferrer"/);
+  assert.match(homeHtml, /rel="sponsored nofollow noopener"/);
 
   const product = handleShopRoute("/shop/products/rider-waite-tarot-deck");
   assert.equal(product.status, 200);

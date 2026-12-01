@@ -1,13 +1,14 @@
 import { DEFAULT_AFFILIATE_TAG, isValidAsin } from "./affiliate.ts";
 
+// Fixed values: environment settings cannot change the marketplace or partner tag.
+const API_MARKETPLACE = "www.amazon.com";
+
 export interface AmazonCreatorsEnv {
   ORACLE_KV?: KVNamespace;
   AMAZON_CREDENTIAL_ID?: string;
   AMAZON_CREDENTIAL_SECRET?: string;
   AMAZON_APPLICATION_ID?: string;
   AMAZON_CREDENTIAL_VERSION?: string;
-  AMAZON_PARTNER_TAG?: string;
-  AMAZON_MARKETPLACE?: string;
 }
 
 export interface AmazonImageResource {
@@ -153,7 +154,7 @@ export async function getCreatorsAccessToken(
   }
 
   const version = env.AMAZON_CREDENTIAL_VERSION?.trim() || "3.1";
-  const marketplace = env.AMAZON_MARKETPLACE?.trim() || "www.amazon.com";
+  const marketplace = API_MARKETPLACE;
   const auth = resolveAuthConfig(version);
   const memKey = tokenCacheKey(auth.version, marketplace);
 
@@ -299,7 +300,7 @@ function parseCreatorsItem(raw: unknown, marketplace: string, fetchedAt: number)
 export async function getCachedCatalogMap(
   env: AmazonCreatorsEnv,
   asins: string[],
-  marketplace = env.AMAZON_MARKETPLACE?.trim() || "www.amazon.com",
+  marketplace: string = API_MARKETPLACE,
 ): Promise<Map<string, CatalogItemMetadata>> {
   const result = new Map<string, CatalogItemMetadata>();
   if (!env.ORACLE_KV) return result;
@@ -327,19 +328,14 @@ export async function fetchCatalogBatch(
   env: AmazonCreatorsEnv,
   asins: string[],
   options: {
-    marketplace?: string;
-    partnerTag?: string;
     fetchImpl?: typeof fetch;
   } = {},
 ): Promise<{
   items: Map<string, CatalogItemMetadata>;
   errorCode: string | null;
 }> {
-  const marketplace = options.marketplace || env.AMAZON_MARKETPLACE?.trim() || "www.amazon.com";
-  const partnerTag =
-    marketplace.toLowerCase() === "www.amazon.com"
-      ? DEFAULT_AFFILIATE_TAG
-      : options.partnerTag || env.AMAZON_PARTNER_TAG?.trim() || DEFAULT_AFFILIATE_TAG;
+  const marketplace = API_MARKETPLACE;
+  const partnerTag = DEFAULT_AFFILIATE_TAG;
   const fetchImpl = options.fetchImpl || fetch;
   const validAsins = Array.from(new Set(asins.map((a) => a.trim().toUpperCase()).filter(isValidAsin)));
   const items = new Map<string, CatalogItemMetadata>();
@@ -452,7 +448,7 @@ export async function getCatalogHealth(
   asins: string[],
 ): Promise<CatalogHealthSummary> {
   const version = env.AMAZON_CREDENTIAL_VERSION?.trim() || "3.1";
-  const marketplace = env.AMAZON_MARKETPLACE?.trim() || "www.amazon.com";
+  const marketplace = API_MARKETPLACE;
   const cached = await getCachedCatalogMap(env, asins, marketplace);
 
   let withImageCount = 0;
